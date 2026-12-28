@@ -446,8 +446,8 @@
   }
 }
 
-/* Alliance 2026 additions */
-.brand-logo{display:flex;align-items:center;flex:0 1 310px;min-width:160px}.brand-logo img{display:block;width:100%;height:auto;max-height:66px;object-fit:contain;object-position:left center}.alliance-section{padding:88px 24px}.alliance-soft{background:#f3f8fc}.alliance-container{width:min(1180px,100%);margin:auto}.section-heading{max-width:780px;margin:0 auto 40px;text-align:center}.section-heading h2{font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.15;color:#071d42;margin:12px 0}.section-heading p{color:#5b6a7c;line-height:1.8;font-size:17px}.eyebrow{color:#c81035;font-size:12px;font-weight:800;letter-spacing:2px}.values-grid,.partners-grid,.stats-grid{display:grid;gap:20px}.values-grid{grid-template-columns:repeat(4,1fr)}.values-grid article,.stats-grid article{background:#fff;border:1px solid #e3eaf1;border-radius:20px;padding:28px;box-shadow:0 10px 25px #001b4009}.values-grid article span{color:#c81035;font-weight:800}.values-grid h3{font-weight:800;font-size:20px;margin:14px 0}.values-grid p,.stats-grid p{line-height:1.7;color:#5b6a7c}.partners-grid,.stats-grid{grid-template-columns:repeat(3,1fr)}.partners-grid a{min-height:180px;display:flex;align-items:center;justify-content:center;background:white;border:1px solid #e5eaf0;border-radius:20px;padding:25px}.partners-grid img{width:100%;max-width:260px;height:115px;object-fit:contain}.stats-grid article{text-align:center}.stats-grid strong{display:block;font-size:clamp(42px,5vw,65px);color:#0869b0;line-height:1.2}.stats-grid a{color:#bd1238;font-weight:800}.editorial-note{margin-top:16px;font-size:12px;color:#667085}.alliance-footer{background:#071d42;color:#dbe6f5;padding:70px 24px 20px}.footer-grid{display:grid;grid-template-columns:1.15fr .75fr 1.2fr;gap:60px}.alliance-footer h3{font-size:17px;font-weight:800;color:white;margin:0 0 20px}.alliance-footer a{display:block;margin:10px 0;color:#dbe6f5;text-decoration:none}.alliance-footer a:hover{color:#80caff}.alliance-footer p{line-height:1.75}.footer-logo{width:300px;max-width:100%;background:white;border-radius:12px;padding:12px;margin-bottom:18px}.social-links{display:flex;flex-wrap:wrap;gap:8px 17px;margin-top:15px}.footer-bottom{text-align:center;border-top:1px solid #ffffff2b;padding-top:20px;margin-top:55px;font-size:13px}.footer-bottom a{display:inline}.alliance-faq-module{scroll-margin-top:90px}#quienes-somos,#miembros,#destinos{scroll-margin-top:90px}@media(max-width:1050px){.values-grid{grid-template-columns:repeat(2,1fr)}.brand-logo{flex-basis:260px}}@media(max-width:700px){.alliance-section{padding:60px 18px}.values-grid,.partners-grid,.stats-grid,.footer-grid{grid-template-columns:1fr}.partners-grid a{min-height:140px}.footer-grid{gap:35px}.brand-logo{flex-basis:205px;min-width:140px}.brand-logo img{max-height:52px}}
+/* Summer Work Al 2026 additions */
+.brand-logo{display:flex;align-items:center;flex:0 1 310px;min-width:160px}.brand-logo img{display:block;width:100%;height:auto;max-height:66px;object-fit:contain;object-position:left center}.summer-work-al-section{padding:88px 24px}.summer-work-al-soft{background:#f3f8fc}.summer-work-al-container{width:min(1180px,100%);margin:auto}.section-heading{max-width:780px;margin:0 auto 40px;text-align:center}.section-heading h2{font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.15;color:#071d42;margin:12px 0}.section-heading p{color:#5b6a7c;line-height:1.8;font-size:17px}.eyebrow{color:#c81035;font-size:12px;font-weight:800;letter-spacing:2px}.values-grid,.partners-grid,.stats-grid{display:grid;gap:20px}.values-grid{grid-template-columns:repeat(4,1fr)}.values-grid article,.stats-grid article{background:#fff;border:1px solid #e3eaf1;border-radius:20px;padding:28px;box-shadow:0 10px 25px #001b4009}.values-grid article span{color:#c81035;font-weight:800}.values-grid h3{font-weight:800;font-size:20px;margin:14px 0}.values-grid p,.stats-grid p{line-height:1.7;color:#5b6a7c}.partners-grid,.stats-grid{grid-template-columns:repeat(3,1fr)}.partners-grid a{min-height:180px;display:flex;align-items:center;justify-content:center;background:white;border:1px solid #e5eaf0;border-radius:20px;padding:25px}.partners-grid img{width:100%;max-width:260px;height:115px;object-fit:contain}.stats-grid article{text-align:center}.stats-grid strong{display:block;font-size:clamp(42px,5vw,65px);color:#0869b0;line-height:1.2}.stats-grid a{color:#bd1238;font-weight:800}.editorial-note{margin-top:16px;font-size:12px;color:#667085}.summer-work-al-footer{background:#071d42;color:#dbe6f5;padding:70px 24px 20px}.footer-grid{display:grid;grid-template-columns:1.15fr .75fr 1.2fr;gap:60px}.summer-work-al-footer h3{font-size:17px;font-weight:800;color:white;margin:0 0 20px}.summer-work-al-footer a{display:block;margin:10px 0;color:#dbe6f5;text-decoration:none}.summer-work-al-footer a:hover{color:#80caff}.summer-work-al-footer p{line-height:1.75}.footer-logo{width:300px;max-width:100%;background:white;border-radius:12px;padding:12px;margin-bottom:18px}.social-links{display:flex;flex-wrap:wrap;gap:8px 17px;margin-top:15px}.footer-bottom{text-align:center;border-top:1px solid #ffffff2b;padding-top:20px;margin-top:55px;font-size:13px}.footer-bottom a{display:inline}.summer-work-al-faq-module{scroll-margin-top:90px}#quienes-somos,#miembros,#destinos{scroll-margin-top:90px}@media(max-width:1050px){.values-grid{grid-template-columns:repeat(2,1fr)}.brand-logo{flex-basis:260px}}@media(max-width:700px){.summer-work-al-section{padding:60px 18px}.values-grid,.partners-grid,.stats-grid,.footer-grid{grid-template-columns:1fr}.partners-grid a{min-height:140px}.footer-grid{gap:35px}.brand-logo{flex-basis:205px;min-width:140px}.brand-logo img{max-height:52px}}
 
 #summer-work {
   position: relative;
@@ -1065,7 +1065,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/f5a68626-bcbe-414d-a4bc-153fffe424f1.jpg") center / cover;
+    url("../assets/") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1146,7 +1146,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("../assets/team-group.jpg") center / cover;
+    url("../assets/viaje\ img.jpg") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1270,7 +1270,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 35%, #061c43bd),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+    url("../assets/team-group.jpg") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1382,7 +1382,7 @@
   inset: 0 38% 0 0;
   background:
     linear-gradient(90deg, #071d4230, #071d42c9),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+    url("../assets/team-group.jpg") center / cover;
 }
 
 .experiences-story__content {
@@ -1433,7 +1433,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 35%, #061c43bd),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/Forum.png") center 35% / cover;
+    url("../assets/team-group.jpg") center 35% / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1677,7 +1677,7 @@
     inset: 0 0 0 0;
     background:
       linear-gradient(180deg, #071d4233 0%, #071d42 75%),
-      url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+      url("../assets/team-group.jpg") center / cover;
   }
 
   .experiences-story__content {
@@ -1890,7 +1890,7 @@
   border-radius: 28px;
   background:
     linear-gradient(180deg, transparent 40%, #061c4340),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/event-coordinator-19.png") center / cover;
+    url("../assets/team-group.jpg") center / cover;
   box-shadow: 0 22px 55px #071b4424;
 }
 
@@ -2067,7 +2067,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/Trainee-Cheff-2.jpg") center / cover;
+    url("../assets/team-group.jpg") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -2112,7 +2112,7 @@
 .camp-hero__visual {
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("https://alliancerd.com/wp-content/uploads/2023/08/camping-4303357_1280-3.jpg") center / cover;
+    url("../assets/team-group.jpg") center / cover;
 }
 
 .spain-hero {
@@ -2123,7 +2123,7 @@
 .spain-hero__visual {
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("https://alliancerd.com/wp-content/uploads/2025/05/Madrid_3.webp") center / cover;
+    url("../assets/team-group.jpg") center / cover;
 }
 
 .camp-steps,
@@ -2468,14 +2468,14 @@
   line-height: 1.75;
 }
 
-.alliance-footer .social-links {
+.summer-work-al-footer .social-links {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 18px;
   margin-top: 18px;
 }
 
-.alliance-footer .social-links .social-link {
+.summer-work-al-footer .social-links .social-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -2505,7 +2505,7 @@
   stroke: none;
 }
 
-.alliance-footer .social-link:hover {
+.summer-work-al-footer .social-link:hover {
   color: #80caff;
 }
 
@@ -2519,12 +2519,12 @@
     padding: 28px 20px;
   }
 
-  .alliance-footer .social-links {
+  .summer-work-al-footer .social-links {
     gap: 12px;
     margin-top: 22px;
   }
 
-  .alliance-footer .social-links .social-link {
+  .summer-work-al-footer .social-links .social-link {
     width: 48px;
     height: 48px;
     justify-content: center;
