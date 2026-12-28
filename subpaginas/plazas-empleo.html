@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b44" />
+    <meta
+      name="description"
+      content="Explora las plazas de empleo de Summer Work and Travel e Internship / Trainee con Alliance International."
+    />
+    <title>Plazas de Empleo | Alliance International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
+      <a class="brand-logo" href="../index.html#inicio" aria-label="Alliance International inicio">
+        <img src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" />
+      </a>
+            <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Sobre Nosotros&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="../index.html#ventajas">Ventajas</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="instalaciones.html">Instalaciones</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-red">Programas&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html">Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50 font-bold text-brand-red" href="plazas-empleo.html" aria-current="page">Plazas de Empleo</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html">Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-camp.html">Summer Camp</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Galer&iacute;a&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+        </div>
+      </div>
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="contacto.html">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-[18px]">
+        <a
+          class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex"
+          data-message="Hola, deseo información sobre las plazas de empleo de Alliance International."
+        >Escríbenos por WhatsApp →</a>
+        <button
+          class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden"
+          id="menuToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        ><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </div>
+    </header>
+    <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
+        <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
+      <div class="mb-[18px] flex items-center justify-between">
+        <strong>Men&uacute;</strong>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Sobre Nosotros</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="../index.html#ventajas">Ventajas</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="instalaciones.html">Instalaciones</a>
+      </details>
+      <details open>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold text-brand-red">Programas</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html">Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600 font-bold text-brand-red" href="plazas-empleo.html" aria-current="page">Plazas de Empleo</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html">Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-camp.html">Summer Camp</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Galer&iacute;a</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+      </details>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="contacto.html">Contacto</a>
+      <a class="whatsapp block px-[10px] py-4 text-[15px] font-extrabold" data-message="Hola, deseo información sobre las plazas de empleo de Alliance International.">Escr&iacute;benos por WhatsApp</a>
+    </aside>
+
+    <main class="jobs-page">
+      <section class="jobs-hero">
+        <div class="jobs-hero__inner">
+          <div>
+            <span class="eyebrow">OPORTUNIDADES INTERNACIONALES</span>
+            <h1>Plazas de <span>Empleo</span></h1>
+            <p>Alliance ofrece oportunidades de empleo con respetadas y reconocidas compañías norteamericanas.</p>
+            <a class="program-button program-button--red" href="#oportunidades">Explorar oportunidades ↓</a>
+          </div>
+          <div class="jobs-hero__image" role="img" aria-label="Equipo trabajando en un evento"></div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft" id="oportunidades">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">OPCIONES SEGÚN TU PROGRAMA</span>
+            <h2>Encuentra el área ideal para ti</h2>
+            <p>Las plazas de Summer Work and Travel son trabajos de servicio de fácil manejo y no requieren experiencia previa.</p>
+          </header>
+          <div class="jobs-categories">
+            <article class="jobs-category">
+              <div class="jobs-category__icon" aria-hidden="true"><svg class="site-icon" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2" /></svg></div>
+              <span class="eyebrow">PROGRAMA PROFESIONAL</span>
+              <h3>Trainee / Internship</h3>
+              <p>Áreas disponibles para los programas Internship y Trainee:</p>
+              <ul>
+                <li>Hoteles: Front Office, Food and Beverage y Culinary.</li>
+                <li>Hotelería y turismo.</li>
+                <li>Gastronomía.</li>
+                <li>Pastelería (Pastry).</li>
+              </ul>
+              <a class="jobs-category__link" href="internship-trainee.html">Conoce Internship / Trainee →</a>
+            </article>
+            <article class="jobs-category jobs-category--featured">
+              <div class="jobs-category__icon" aria-hidden="true"><svg class="site-icon" viewBox="0 0 24 24"><path d="M21 3 14 21l-3.5-7.5L3 10zM10.5 13.5 21 3" /></svg></div>
+              <span class="eyebrow">PROGRAMA DE VERANO</span>
+              <h3>Summer Work and Travel</h3>
+              <p>Trabajos en el área de servicios, en su mayoría sin necesidad de experiencia previa:</p>
+              <ul>
+                <li>Restaurantes: waiter, hostess, busser, food service, food runner, dishwasher y cashier.</li>
+                <li>Hoteles: front office, customer service, housekeeper, houseman, maintenance y grounds.</li>
+                <li>Salvavidas, atención de piscina y mantenimiento de piscinas.</li>
+                <li>Parques de diversiones: crew, cashier, food service, game attendant y ride operator.</li>
+                <li>Heladerías, restaurantes de comida rápida, tiendas minoristas y supermercados.</li>
+              </ul>
+              <a class="jobs-category__link" href="summer-work.html">Conoce Summer Work →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container jobs-salary">
+          <div class="jobs-salary__copy">
+            <span class="eyebrow">REMUNERACIÓN</span>
+            <h2>Descripción de los salarios</h2>
+            <p>La remuneración depende del tipo de empleo y del estado o ciudad de Estados Unidos donde se encuentre la plaza.</p>
+          </div>
+          <div class="jobs-salary__details">
+            <div class="jobs-salary__range"><strong>$8.25–$12</strong><span>por hora (P/H)</span></div>
+            <ul>
+              <li>Los pagos pueden ser semanales o quincenales, según se especifique en la oferta de empleo (Job Offer).</li>
+              <li>Antes de elegir una plaza, recibirás información sobre el salario y las formas de pago.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="jobs-gallery-section">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">EXPERIENCIAS REALES</span>
+            <h2>Un vistazo a la experiencia</h2>
+          </header>
+          <div class="jobs-gallery">
+            <img src="https://alliancerd.com/wp-content/uploads/2023/08/event-coordinator-62b.png" alt="Participante en una experiencia laboral internacional" loading="lazy" />
+            <img src="https://alliancerd.com/wp-content/uploads/2023/08/IMG_20210904_093614_328.jpg" alt="Experiencia de trabajo en Estados Unidos" loading="lazy" />
+            <img src="https://alliancerd.com/wp-content/uploads/2023/08/IMG_20220902_110125_243.jpg" alt="Participantes durante el programa de intercambio" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="program-cta">
+        <div class="program-container">
+          <span class="eyebrow">CREANDO EXPERIENCIAS DESDE 2007</span>
+          <h2>Únete y sé parte de la experiencia que te ofrecen nuestros programas.</h2>
+          <a class="whatsapp program-button program-button--red" data-message="Hola, quiero conocer las plazas de empleo disponibles y recibir orientación sobre los programas de Alliance.">Solicitar información →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="alliance-footer">
+      <div class="alliance-container footer-grid">
+        <div>
+          <a href="../index.html#inicio" aria-label="Alliance International inicio"><img class="footer-logo" src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" /></a>
+          <p>Intercambios culturales, laborales y educativos desde 2007.</p>
+        </div>
+        <div>
+          <h3>Servicios</h3>
+          <a href="summer-work.html">Summer Work</a>
+          <a href="plazas-empleo.html">Plazas de Empleo</a>
+          <a href="internship-trainee.html">Internship / Trainee</a>
+          <a href="summer-camp.html">Summer Camp</a>
+          <a href="pasantia-espana.html">Pasantía España</a>
+        </div>
+        <div>
+          <h3>Alliance International Recruiting Agency</h3>
+          <p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p>
+          <a href="tel:+18093383222">+1 809-338-3222</a>
+          <a href="mailto:info@alliancerd.com">info@alliancerd.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Alliance International · <a href="../index.html#inicio">Volver al inicio ↑</a></div>
+    </footer>
+    <a
+      class="whatsapp fixed bottom-6 right-[23px] z-[60] grid h-[58px] w-[58px] place-items-center rounded-full bg-[#15c968] text-[32px] text-white shadow-[0_8px_25px_#0003] max-phone:h-[54px] max-phone:w-[54px]"
+      aria-label="Contactar por WhatsApp"
+      data-message="Hola, deseo información sobre las plazas de empleo de Alliance International."
+    ></a>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

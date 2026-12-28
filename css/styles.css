@@ -1,0 +1,2641 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #071b44;
+  --color-brand-blue: #0067c5;
+  --color-brand-red: #e6002e;
+  --color-brand-muted: #5e6b80;
+  --color-brand-pale: #f4f8fc;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --breakpoint-phone: 40.625rem;
+  --breakpoint-nav: 71.875rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    color: var(--color-brand-navy);
+    background: #fff;
+    font-family: var(--font-sans);
+  }
+}
+
+.hero {
+  isolation: isolate;
+}
+
+.site-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hero__slides,
+.hero__slide,
+.hero__slide img,
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__slides {
+  z-index: -1;
+  overflow: hidden;
+}
+
+.hero__slide {
+  opacity: 0;
+  transition: opacity 1400ms ease-in-out;
+}
+
+.hero__slide.is-active {
+  opacity: 1;
+}
+
+.hero__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__scrim {
+  z-index: 0;
+  background: linear-gradient(
+    90deg,
+    #eef8ff 0%,
+    #f4faffed 24%,
+    #e8f6ff83 46%,
+    #002c5610 100%
+  );
+}
+
+.home-highlights {
+  display: grid;
+  width: min(1360px, calc(100% - 48px));
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  align-items: center;
+  gap: clamp(16px, 2vw, 32px);
+  margin: 28px auto 0;
+  border-radius: 22px;
+  padding: 24px clamp(22px, 3vw, 42px);
+  background: #071d42;
+  color: #fff;
+}
+
+.home-highlights__item {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 13px;
+}
+
+.home-highlights__item .site-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.home-highlights__item p {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.home-highlights__item strong {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.home-highlights__item span {
+  color: #c9d6e9;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.home-highlights__cta,
+.home-destinations__primary,
+.home-destinations__secondary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.home-highlights__cta {
+  white-space: nowrap;
+  background: #e6002e;
+  color: #fff;
+}
+
+.home-highlights__cta:hover,
+.home-destinations__primary:hover {
+  transform: translateY(-2px);
+  background: #bd0026;
+  box-shadow: 0 8px 20px #0003;
+}
+
+.home-destinations {
+  display: grid;
+  min-height: 430px;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  margin-top: 0;
+  background: #071d42;
+  color: #fff;
+}
+
+.home-destinations__image {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  background: #123b68;
+}
+
+.home-destinations__image::after {
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(180deg, transparent, #061a39b8);
+  content: "";
+}
+
+.home-destinations__image img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 700ms ease;
+}
+
+.home-destinations__image:hover img {
+  transform: scale(1.035);
+}
+
+.home-destinations__image-note {
+  position: absolute;
+  z-index: 1;
+  right: clamp(20px, 4vw, 56px);
+  bottom: 30px;
+  left: clamp(20px, 4vw, 56px);
+  display: grid;
+  gap: 6px;
+}
+
+.home-destinations__image-note span,
+.home-destinations__eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.home-destinations__image-note span {
+  color: #b9dfff;
+}
+
+.home-destinations__image-note strong {
+  max-width: 400px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2vw, 27px);
+  line-height: 1.2;
+}
+
+.home-destinations__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(42px, 6vw, 88px) clamp(28px, 7vw, 112px);
+}
+
+.home-destinations__eyebrow {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.home-destinations__eyebrow::after {
+  width: 40px;
+  height: 3px;
+  background: #e6002e;
+  content: "";
+}
+
+.home-destinations__content h2 {
+  max-width: 760px;
+  margin: 26px 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4.4vw, 64px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+
+.home-destinations__content h2 span {
+  color: #61b8ff;
+}
+
+.home-destinations__content > p {
+  max-width: 610px;
+  margin: 0;
+  color: #dbe6f5;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.home-destinations__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.home-destinations__primary {
+  background: #e6002e;
+  color: #fff;
+}
+
+.home-destinations__secondary {
+  border: 1px solid #ffffff70;
+  color: #fff;
+}
+
+.home-destinations__secondary:hover {
+  transform: translateY(-2px);
+  background: #ffffff16;
+}
+
+@media (max-width: 1050px) {
+  .home-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+  }
+
+  .home-highlights__cta {
+    grid-column: 1 / -1;
+  }
+
+  .home-destinations {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .home-destinations__content {
+    padding-inline: clamp(28px, 4vw, 56px);
+  }
+}
+
+@media (max-width: 650px) {
+  .home-highlights {
+    width: calc(100% - 32px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+    margin-top: 22px;
+    border-radius: 18px;
+    padding: 22px 16px;
+  }
+
+  .home-highlights__item {
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .home-highlights__item .site-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .home-highlights__item strong {
+    font-size: 13px;
+  }
+
+  .home-highlights__item span {
+    font-size: 10px;
+  }
+
+  .home-highlights__cta {
+    min-height: 46px;
+    padding-inline: 12px;
+    font-size: 12px;
+  }
+
+  .home-destinations {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-destinations__image {
+    min-height: 270px;
+  }
+
+  .home-destinations__content {
+    padding: 38px 22px 44px;
+  }
+
+  .home-destinations__content h2 {
+    margin-top: 22px;
+    font-size: clamp(34px, 10vw, 46px);
+  }
+
+  .home-destinations__content > p {
+    font-size: 15px;
+  }
+
+  .home-destinations__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .home-destinations__actions > a {
+    width: 100%;
+  }
+}
+
+.drawer {
+  transform: translateX(110%);
+}
+
+.drawer.open {
+  transform: translateX(0);
+}
+
+.drawer details > summary {
+  position: relative;
+  padding-right: 2.5rem;
+  list-style: none;
+}
+
+.drawer details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.drawer details > summary::after {
+  position: absolute;
+  top: 1.2rem;
+  right: 0.85rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.drawer details[open] > summary::after {
+  color: var(--color-brand-red);
+  transform: rotate(225deg);
+}
+
+.drawer details:not([open]) > summary {
+  padding-bottom: 2.6rem;
+}
+
+.drawer details:not([open]) > summary::before {
+  position: absolute;
+  bottom: 0.55rem;
+  left: 0.625rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: linear-gradient(110deg, #fff1f3, #f3f8fc);
+  color: #69768a;
+  content: "Toca para desplegar opciones";
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 40.625rem) {
+  .hero {
+    color: white;
+  }
+
+  .hero__scrim {
+    background: linear-gradient(180deg, #031c4590, #061c43d9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__slide {
+    transition: none;
+  }
+
+  .drawer details > summary::after {
+    transition: none;
+  }
+}
+
+/* Alliance 2026 additions */
+.brand-logo{display:flex;align-items:center;flex:0 1 310px;min-width:160px}.brand-logo img{display:block;width:100%;height:auto;max-height:66px;object-fit:contain;object-position:left center}.alliance-section{padding:88px 24px}.alliance-soft{background:#f3f8fc}.alliance-container{width:min(1180px,100%);margin:auto}.section-heading{max-width:780px;margin:0 auto 40px;text-align:center}.section-heading h2{font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.15;color:#071d42;margin:12px 0}.section-heading p{color:#5b6a7c;line-height:1.8;font-size:17px}.eyebrow{color:#c81035;font-size:12px;font-weight:800;letter-spacing:2px}.values-grid,.partners-grid,.stats-grid{display:grid;gap:20px}.values-grid{grid-template-columns:repeat(4,1fr)}.values-grid article,.stats-grid article{background:#fff;border:1px solid #e3eaf1;border-radius:20px;padding:28px;box-shadow:0 10px 25px #001b4009}.values-grid article span{color:#c81035;font-weight:800}.values-grid h3{font-weight:800;font-size:20px;margin:14px 0}.values-grid p,.stats-grid p{line-height:1.7;color:#5b6a7c}.partners-grid,.stats-grid{grid-template-columns:repeat(3,1fr)}.partners-grid a{min-height:180px;display:flex;align-items:center;justify-content:center;background:white;border:1px solid #e5eaf0;border-radius:20px;padding:25px}.partners-grid img{width:100%;max-width:260px;height:115px;object-fit:contain}.stats-grid article{text-align:center}.stats-grid strong{display:block;font-size:clamp(42px,5vw,65px);color:#0869b0;line-height:1.2}.stats-grid a{color:#bd1238;font-weight:800}.editorial-note{margin-top:16px;font-size:12px;color:#667085}.alliance-footer{background:#071d42;color:#dbe6f5;padding:70px 24px 20px}.footer-grid{display:grid;grid-template-columns:1.15fr .75fr 1.2fr;gap:60px}.alliance-footer h3{font-size:17px;font-weight:800;color:white;margin:0 0 20px}.alliance-footer a{display:block;margin:10px 0;color:#dbe6f5;text-decoration:none}.alliance-footer a:hover{color:#80caff}.alliance-footer p{line-height:1.75}.footer-logo{width:300px;max-width:100%;background:white;border-radius:12px;padding:12px;margin-bottom:18px}.social-links{display:flex;flex-wrap:wrap;gap:8px 17px;margin-top:15px}.footer-bottom{text-align:center;border-top:1px solid #ffffff2b;padding-top:20px;margin-top:55px;font-size:13px}.footer-bottom a{display:inline}.alliance-faq-module{scroll-margin-top:90px}#quienes-somos,#miembros,#destinos{scroll-margin-top:90px}@media(max-width:1050px){.values-grid{grid-template-columns:repeat(2,1fr)}.brand-logo{flex-basis:260px}}@media(max-width:700px){.alliance-section{padding:60px 18px}.values-grid,.partners-grid,.stats-grid,.footer-grid{grid-template-columns:1fr}.partners-grid a{min-height:140px}.footer-grid{gap:35px}.brand-logo{flex-basis:205px;min-width:140px}.brand-logo img{max-height:52px}}
+
+#summer-work {
+  position: relative;
+  border: 1px solid #e5eaf1;
+  border-radius: 18px;
+  padding: 10px;
+  box-shadow: 0 14px 34px #001b4022;
+}
+
+#summer-work .summer-work-card__image {
+  display: block;
+  height: 180px;
+  border-radius: 13px;
+  object-position: 58% center;
+  transition: transform 300ms ease;
+}
+
+#summer-work:hover .summer-work-card__image {
+  transform: scale(1.035);
+}
+
+#summer-work .summer-work-card__content {
+  padding: 0 10px 12px;
+}
+
+#summer-work .summer-work-card__badge {
+  z-index: 1;
+  margin-top: -26px;
+  border-width: 4px;
+  background: #fff;
+  box-shadow: 0 4px 12px #071b4426;
+}
+
+#summer-work h2 {
+  margin: 11px 0;
+  color: #071b44;
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+#summer-work p {
+  min-height: 60px;
+  margin: 0 0 15px;
+  color: #5e6b80;
+  line-height: 1.6;
+}
+
+#summer-work .summer-work-card__link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 0 16px;
+  background: #071b44;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+#summer-work .summer-work-card__link:hover {
+  transform: translateY(-1px);
+  background: #c81035;
+}
+
+@media (max-width: 40.625rem) {
+  #summer-work {
+    grid-template-columns: 42% minmax(0, 1fr);
+    align-items: stretch;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  #summer-work .summer-work-card__image {
+    height: 100%;
+    min-height: 190px;
+    border-radius: 12px;
+    object-position: 58% center;
+  }
+
+  #summer-work .summer-work-card__content {
+    padding: 6px 6px 6px 0;
+  }
+
+  #summer-work .summer-work-card__badge {
+    width: 38px;
+    height: 38px;
+    margin: 0 0 7px;
+    font-size: 17px;
+  }
+
+  #summer-work h2 {
+    margin: 7px 0;
+    font-size: 18px;
+    line-height: 1.08;
+  }
+
+  #summer-work p {
+    min-height: 0;
+    margin-bottom: 10px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  #summer-work .summer-work-card__link {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+}
+
+.program-page {
+  color: var(--color-brand-navy);
+}
+
+.program-hero {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 15%, #268bd638, transparent 38%),
+    linear-gradient(135deg, #f3f9ff, #fff 62%);
+}
+
+.program-hero__inner,
+.program-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.program-hero__inner {
+  display: grid;
+  min-height: 540px;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+  padding-block: 64px;
+}
+
+.program-hero__copy h1 {
+  margin: 16px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(44px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.program-hero__copy h1 span {
+  display: block;
+  margin-top: 8px;
+  color: #0869b0;
+  font-size: 0.55em;
+  letter-spacing: -0.025em;
+}
+
+.program-hero__copy > p:not(.program-hero__lead) {
+  max-width: 530px;
+  color: #5e6b80;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.program-hero__lead {
+  margin: 0;
+  color: #c81035;
+  font-size: clamp(19px, 2vw, 24px);
+  font-weight: 700;
+}
+
+.program-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.program-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 0 21px;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.program-button:hover {
+  transform: translateY(-2px);
+}
+
+.program-button--red {
+  background: #e6002e;
+  color: white;
+}
+
+.program-button--red:hover {
+  background: #bd0026;
+}
+
+.program-button--light {
+  border-color: #dbe5ef;
+  background: white;
+  color: #071b44;
+}
+
+.program-button--blue {
+  background: #0869b0;
+  color: white;
+}
+
+.program-button--blue:hover {
+  background: #071b44;
+}
+
+.program-button--whatsapp {
+  background: #15c968;
+  color: white;
+}
+
+.program-button--whatsapp:hover {
+  background: #0ca654;
+}
+
+.whatsapp-icon {
+  display: block;
+  width: 1.25em;
+  height: 1.25em;
+  flex: 0 0 auto;
+}
+
+.whatsapp.fixed {
+  border: 2px solid white;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.whatsapp.fixed:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 12px 30px #0004;
+}
+
+.whatsapp.fixed .whatsapp-icon {
+  width: 1em;
+  height: 1em;
+}
+
+.drawer .whatsapp {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+}
+
+.program-hero__visual {
+  position: relative;
+  min-height: 390px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=1200&q=85") center 48% / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.program-hero__note {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  min-width: 190px;
+  border: 1px solid #ffffff66;
+  border-radius: 18px;
+  padding: 18px 21px;
+  background: #071b44eF;
+  color: white;
+  box-shadow: 0 12px 30px #001b4030;
+}
+
+.program-hero__note span {
+  color: #a8d7ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.program-hero__note strong {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 1;
+}
+
+.program-hero__note p {
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+.program-section {
+  padding-block: 82px;
+}
+
+.program-section--soft {
+  background: #f4f8fc;
+}
+
+.program-overview {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.program-overview h2,
+.program-heading h2,
+.program-jobs h2,
+.program-cta h2 {
+  margin: 12px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.program-overview__copy p,
+.program-heading > p,
+.program-jobs p {
+  margin: 0 0 15px;
+  color: #5e6b80;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.program-heading {
+  max-width: 730px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.program-heading h2 {
+  margin-bottom: 10px;
+}
+
+.program-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.program-info-card {
+  min-height: 200px;
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 26px;
+  background: white;
+  box-shadow: 0 10px 28px #001b400b;
+}
+
+.program-info-card__number {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 14px;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.program-info-card h3,
+.program-documents h3,
+.program-interview h3,
+.program-jobs__panel h3 {
+  margin: 18px 0 8px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.program-info-card p,
+.program-documents p,
+.program-interview p,
+.program-jobs__panel p {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.program-documents {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.program-documents article {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  border: 1px solid #e3eaf1;
+  border-radius: 18px;
+  padding: 22px;
+  background: white;
+}
+
+.program-documents article > span {
+  flex: 0 0 38px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff0f3;
+  color: #c81035;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.program-documents h3 {
+  margin: 3px 0 7px;
+  font-size: 16px;
+}
+
+.program-interview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-top: 26px;
+  border-radius: 22px;
+  padding: 28px 32px;
+  background: #071b44;
+  color: white;
+}
+
+.program-interview .eyebrow {
+  color: #80caff;
+}
+
+.program-interview h3 {
+  margin-top: 8px;
+  color: white;
+  font-size: 22px;
+}
+
+.program-interview p {
+  max-width: 670px;
+  color: #dbe6f5;
+}
+
+.program-interview .program-button {
+  flex: 0 0 auto;
+}
+
+.program-details {
+  display: grid;
+  gap: 14px;
+}
+
+.program-details details {
+  border: 1px solid #e3eaf1;
+  border-radius: 16px;
+  padding: 0 22px;
+  background: white;
+  box-shadow: 0 8px 24px #001b4008;
+}
+
+.program-details summary {
+  position: relative;
+  cursor: pointer;
+  padding: 21px 35px 21px 0;
+  color: #071b44;
+  font-size: 17px;
+  font-weight: 800;
+  list-style: none;
+}
+
+.program-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.program-details summary::after {
+  position: absolute;
+  right: 0;
+  content: "+";
+  color: #0869b0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.program-details details[open] summary::after {
+  content: "−";
+}
+
+.program-details ul {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  border-top: 1px solid #e8edf2;
+  padding: 18px 0 22px 20px;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.program-details li::marker {
+  color: #c81035;
+}
+
+.program-jobs {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 54px;
+  align-items: center;
+}
+
+.program-jobs__heading h2 {
+  margin-bottom: 18px;
+}
+
+.program-text-link {
+  color: #0869b0;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.program-text-link:hover {
+  color: #c81035;
+}
+
+.program-jobs__panel {
+  border: 1px solid #e3eaf1;
+  border-radius: 22px;
+  padding: 30px;
+  background: #f4f8fc;
+}
+
+.program-jobs__panel h3 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.program-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: benefit;
+}
+
+.program-benefits li {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #e3eaf1;
+  border-radius: 16px;
+  padding: 16px 19px;
+  background: white;
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  counter-increment: benefit;
+}
+
+.program-benefits li::before {
+  content: "0" counter(benefit);
+  color: #c81035;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.program-cta {
+  padding: 78px 24px;
+  background:
+    radial-gradient(ellipse at 88% 20%, #2584c841, transparent 38%),
+    linear-gradient(120deg, #061c43, #0755a1);
+  color: white;
+  text-align: center;
+}
+
+.program-cta .eyebrow {
+  color: #80caff;
+}
+
+.program-cta h2 {
+  max-width: 760px;
+  margin: 14px auto 26px;
+  color: white;
+}
+
+.facilities-hero {
+  background:
+    radial-gradient(ellipse at 82% 15%, #268bd638, transparent 38%),
+    linear-gradient(135deg, #f3f9ff, #fff 62%);
+}
+
+.facilities-hero__visual {
+  position: relative;
+  min-height: 390px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/f5a68626-bcbe-414d-a4bc-153fffe424f1.jpg") center / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.facilities-video {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 8px solid white;
+  border-radius: 24px;
+  background: #071b44;
+  box-shadow: 0 20px 50px #071b4420;
+}
+
+.facilities-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.facilities-gallery-section {
+  scroll-margin-top: 90px;
+}
+
+.facilities-gallery {
+  display: grid;
+  grid-auto-flow: dense;
+  grid-auto-rows: 180px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.facilities-gallery a {
+  display: block;
+  overflow: hidden;
+  min-width: 0;
+  border-radius: 18px;
+  background: #eaf0f6;
+}
+
+.facilities-gallery a:nth-child(1),
+.facilities-gallery a:nth-child(8) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.facilities-gallery a:nth-child(6),
+.facilities-gallery a:nth-child(10) {
+  grid-row: span 2;
+}
+
+.facilities-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 250ms ease;
+}
+
+.facilities-gallery a:hover img {
+  transform: scale(1.04);
+}
+
+.about-hero {
+  background:
+    radial-gradient(ellipse at 82% 15%, #268bd638, transparent 38%),
+    linear-gradient(135deg, #f3f9ff, #fff 62%);
+}
+
+.about-hero .program-hero__copy h1 span {
+  font-size: 0.46em;
+  line-height: 1.15;
+}
+
+.about-hero__visual {
+  position: relative;
+  min-height: 430px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("../assets/team-group.jpg") center / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.about-story h2 {
+  margin: 12px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.about-story__copy p {
+  margin: 0 0 15px;
+  color: #5e6b80;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-inline-link {
+  display: inline-block;
+  margin-top: 5px;
+  color: #bd1238;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.about-inline-link:hover {
+  color: #071b44;
+}
+
+.about-office-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-team-card {
+  min-height: 210px;
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 26px;
+  background: white;
+  box-shadow: 0 10px 28px #001b400b;
+  text-align: center;
+}
+
+.about-team-card--lead {
+  background: linear-gradient(145deg, #f3f9ff, #fff 70%);
+}
+
+.about-team-card__initials {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 15px;
+  place-items: center;
+  border: 1px solid #d8e9f8;
+  border-radius: 50%;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.about-team-card h3 {
+  margin: 0 0 7px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.about-team-card p,
+.about-cta-copy {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.about-cta-copy {
+  margin: -10px auto 26px;
+  color: #dbe6f5;
+  font-size: 16px;
+}
+
+.experiences-hero {
+  background:
+    radial-gradient(ellipse at 82% 15%, #268bd638, transparent 38%),
+    linear-gradient(135deg, #f3f9ff, #fff 62%);
+}
+
+.experiences-hero .program-hero__copy h1 span {
+  display: block;
+  margin-top: 8px;
+  color: #0869b0;
+  font-size: 0.62em;
+  letter-spacing: -0.035em;
+}
+
+.experiences-hero__visual {
+  position: relative;
+  min-height: 430px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 35%, #061c43bd),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.experiences-gallery-section {
+  scroll-margin-top: 90px;
+}
+
+.experiences-fair-section {
+  scroll-margin-top: 90px;
+}
+
+.experiences-gallery {
+  columns: 4;
+  column-gap: 16px;
+}
+
+.experiences-gallery a {
+  display: block;
+  break-inside: avoid;
+  overflow: hidden;
+  min-width: 0;
+  margin-bottom: 16px;
+  border-radius: 18px;
+  background: #eaf0f6;
+}
+
+.experiences-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.experiences-gallery a:hover {
+  box-shadow: 0 10px 24px #001b4020;
+}
+
+.experiences-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.experiences-category-card {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  scroll-margin-top: 6rem;
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 24px;
+  background: white;
+  box-shadow: 0 10px 28px #001b400b;
+  color: #071b44;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.experiences-category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px #001b4017;
+}
+
+.experiences-category-card__number {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 13px;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.experiences-category-card h3 {
+  margin: 20px 0 auto;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.experiences-category-card__link {
+  margin-top: 16px;
+  color: #bd1238;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.stats-grid strong[data-count-up] {
+  font-variant-numeric: tabular-nums;
+}
+
+.experiences-story {
+  position: relative;
+  display: grid;
+  min-height: 410px;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  overflow: hidden;
+  padding: 70px max(24px, calc((100vw - 1180px) / 2));
+  background: #071d42;
+  color: white;
+}
+
+.experiences-story__image {
+  position: absolute;
+  inset: 0 38% 0 0;
+  background:
+    linear-gradient(90deg, #071d4230, #071d42c9),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+}
+
+.experiences-story__content {
+  position: relative;
+  z-index: 1;
+  grid-column: 2;
+}
+
+.experiences-story__content h2 {
+  margin: 12px 0;
+  color: white;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.experiences-story__content p {
+  max-width: 420px;
+  margin: 0;
+  color: #dbe6f5;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.experiences-story__content .program-hero__actions {
+  align-items: flex-start;
+}
+
+.contact-hero {
+  background:
+    radial-gradient(ellipse at 82% 15%, #268bd638, transparent 38%),
+    linear-gradient(135deg, #f3f9ff, #fff 62%);
+}
+
+.contact-hero .program-hero__copy h1 span {
+  display: block;
+  margin-top: 8px;
+  color: #0869b0;
+  font-size: 0.58em;
+  letter-spacing: -0.035em;
+}
+
+.contact-hero__visual {
+  position: relative;
+  min-height: 430px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 35%, #061c43bd),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/Forum.png") center 35% / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.contact-options-section {
+  background: #f4f8fc;
+}
+
+.contact-options-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-option-card {
+  display: flex;
+  min-height: 285px;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 28px;
+  background: white;
+  box-shadow: 0 10px 28px #001b400b;
+}
+
+.contact-option-card__icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 14px;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.contact-option-card h3 {
+  margin: 20px 0 8px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.contact-option-card > p {
+  margin: 0 0 15px;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contact-option-card__link,
+.contact-option-card__action {
+  margin-top: auto;
+  color: #071b44;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.contact-option-card__action {
+  margin-top: 12px;
+  color: #0869b0;
+}
+
+.contact-option-card .whatsapp.contact-option-card__action {
+  color: #087d42;
+}
+
+.contact-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: auto;
+}
+
+.contact-social-links a {
+  border: 1px solid #dce6ef;
+  border-radius: 999px;
+  padding: 9px 12px;
+  color: #071b44;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.contact-social-links a:hover {
+  border-color: #c81035;
+  background: #fff6f8;
+}
+
+.contact-interview {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.contact-interview__copy h2 {
+  margin: 12px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.contact-interview__copy > p {
+  margin: 0 0 24px;
+  color: #5e6b80;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contact-interview__image {
+  overflow: hidden;
+  border: 8px solid white;
+  border-radius: 24px;
+  background: #eaf0f6;
+  box-shadow: 0 20px 50px #071b441a;
+}
+
+.contact-interview__image img {
+  display: block;
+  width: 100%;
+  max-height: 470px;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.contact-location-section {
+  background: #f4f8fc;
+}
+
+.contact-map {
+  overflow: hidden;
+  aspect-ratio: 16 / 8;
+  border: 8px solid white;
+  border-radius: 24px;
+  background: #eaf0f6;
+  box-shadow: 0 20px 50px #071b441a;
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.experiences-story__photo {
+  position: absolute;
+  z-index: 1;
+  bottom: 26px;
+  left: max(24px, calc((100vw - 1180px) / 2 + 32px));
+  width: 150px;
+  height: 190px;
+  border: 5px solid white;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 16px 40px #001b4040;
+  transform: rotate(-5deg);
+}
+
+@media (max-width: 50rem) {
+  .program-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-block: 48px;
+  }
+
+  .program-hero__visual {
+    min-height: 320px;
+  }
+
+  .program-overview,
+  .program-jobs,
+  .about-story,
+  .contact-interview {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .program-card-grid,
+  .program-documents,
+  .about-team-grid,
+  .experiences-category-grid,
+  .contact-options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .program-info-card {
+    min-height: 0;
+  }
+
+  .program-interview {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .facilities-gallery {
+    grid-auto-rows: 150px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .facilities-gallery a:nth-child(1),
+  .facilities-gallery a:nth-child(8) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  .facilities-gallery a:nth-child(6),
+  .facilities-gallery a:nth-child(10) {
+    grid-row: span 2;
+  }
+
+  .experiences-gallery {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .experiences-gallery a {
+    margin-bottom: 10px;
+  }
+
+  .experiences-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experiences-story {
+    min-height: 430px;
+    grid-template-columns: 1fr;
+    align-content: end;
+    padding: 50px 24px;
+  }
+
+  .experiences-story__image {
+    inset: 0 0 0 0;
+    background:
+      linear-gradient(180deg, #071d4233 0%, #071d42 75%),
+      url("https://alliancerd.com/wp-content/uploads/2023/08/blonde-g9ba13f918_1920.jpg") center / cover;
+  }
+
+  .experiences-story__content {
+    grid-column: 1;
+  }
+
+  .experiences-story__photo {
+    top: 28px;
+    right: 32px;
+    bottom: auto;
+    left: auto;
+    width: 100px;
+    height: 125px;
+  }
+
+  .contact-options-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40.625rem) {
+  .program-hero__inner,
+  .program-container {
+    width: min(100% - 36px, 1180px);
+  }
+
+  .program-hero__copy h1 {
+    font-size: clamp(40px, 12vw, 58px);
+  }
+
+  .program-hero__actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .program-button {
+    width: 100%;
+  }
+
+  .program-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .facilities-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .about-hero__visual {
+    min-height: 300px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .program-hero__note {
+    right: 13px;
+    bottom: 13px;
+    min-width: 160px;
+    padding: 14px 16px;
+  }
+
+  .program-hero__note strong {
+    font-size: 40px;
+  }
+
+  .program-section {
+    padding-block: 58px;
+  }
+
+  .program-overview h2,
+  .program-heading h2,
+  .program-jobs h2,
+  .program-cta h2 {
+    font-size: clamp(29px, 9vw, 38px);
+  }
+
+  .program-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .program-interview {
+    padding: 23px;
+  }
+
+  .program-cta {
+    padding-block: 60px;
+  }
+
+  .facilities-video {
+    border-width: 4px;
+    border-radius: 16px;
+  }
+
+  .facilities-gallery {
+    grid-auto-rows: 130px;
+    gap: 10px;
+  }
+
+  .facilities-gallery a {
+    border-radius: 12px;
+  }
+
+  .about-team-card {
+    min-height: 0;
+  }
+
+  .experiences-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .experiences-gallery {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .experiences-gallery a {
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+
+  .experiences-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experiences-category-card {
+    min-height: 170px;
+  }
+
+  .experiences-story {
+    min-height: 460px;
+    padding: 44px 20px;
+  }
+
+  .experiences-story__content .program-hero__actions {
+    align-items: stretch;
+  }
+
+  .contact-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .contact-options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-option-card {
+    min-height: 250px;
+  }
+
+  .contact-interview__image {
+    border-width: 5px;
+    border-radius: 18px;
+  }
+
+  .contact-map {
+    aspect-ratio: 4 / 3;
+    border-width: 5px;
+    border-radius: 18px;
+  }
+}
+
+.jobs-hero {
+  overflow: hidden;
+  background: linear-gradient(120deg, #f3f9ff, #fff 70%);
+}
+
+.jobs-hero__inner {
+  display: grid;
+  width: min(1180px, calc(100% - 48px));
+  min-height: 390px;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 56px;
+  margin-inline: auto;
+  padding-block: 54px;
+}
+
+.jobs-hero h1 {
+  margin: 14px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(46px, 6vw, 72px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+.jobs-hero h1 span {
+  color: #0869b0;
+}
+
+.jobs-hero p {
+  max-width: 480px;
+  margin: 0 0 24px;
+  color: #5e6b80;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.jobs-hero__image {
+  min-height: 285px;
+  border: 7px solid white;
+  border-radius: 28px;
+  background:
+    linear-gradient(180deg, transparent 40%, #061c4340),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/event-coordinator-19.png") center / cover;
+  box-shadow: 0 22px 55px #071b4424;
+}
+
+.jobs-categories {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 20px;
+}
+
+.jobs-category {
+  border: 1px solid #e3eaf1;
+  border-radius: 22px;
+  padding: 30px;
+  background: white;
+  box-shadow: 0 12px 30px #001b400b;
+}
+
+.jobs-category--featured {
+  border-color: #cbdcf0;
+  background: linear-gradient(145deg, #fff, #f7fbff);
+}
+
+.jobs-category__icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  margin-bottom: 23px;
+  border-radius: 16px;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-size: 23px;
+}
+
+.jobs-category .eyebrow {
+  font-size: 10px;
+}
+
+.jobs-category h3 {
+  margin: 9px 0 10px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.jobs-category > p {
+  margin: 0 0 17px;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.jobs-category ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 19px;
+  color: #344054;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.jobs-category li::marker {
+  color: #c81035;
+}
+
+.jobs-category__link {
+  display: inline-flex;
+  margin-top: 20px;
+  color: #0869b0;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.jobs-category__link:hover {
+  color: #c81035;
+}
+
+.jobs-salary {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.jobs-salary__copy h2 {
+  margin: 12px 0;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.jobs-salary__copy > p {
+  color: #5e6b80;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.jobs-salary__details {
+  border: 1px solid #e3eaf1;
+  border-radius: 22px;
+  padding: 28px;
+  background: #f4f8fc;
+}
+
+.jobs-salary__range {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid #dce5ef;
+  padding-bottom: 18px;
+}
+
+.jobs-salary__range strong {
+  color: #0869b0;
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.jobs-salary__range span {
+  color: #5e6b80;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.jobs-salary__details ul {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding-left: 19px;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.jobs-salary__details li::marker {
+  color: #c81035;
+}
+
+.jobs-gallery-section {
+  padding-block: 78px;
+  background: #f4f8fc;
+}
+
+.jobs-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.jobs-gallery img {
+  display: block;
+  width: 100%;
+  height: 270px;
+  border-radius: 18px;
+  background: white;
+  object-fit: cover;
+  box-shadow: 0 12px 28px #001b4018;
+}
+
+.internship-hero__visual {
+  position: relative;
+  min-height: 390px;
+  border: 8px solid white;
+  border-radius: 32px;
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/Trainee-Cheff-2.jpg") center / cover;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.internship-recommendation {
+  margin: 22px 0 0;
+  color: #5e6b80;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.internship-documents {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.program-details > details > p {
+  margin: 0 0 12px;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.program-details > details > .program-text-link {
+  display: inline-flex;
+  margin-bottom: 20px;
+}
+
+.camp-hero {
+  overflow: hidden;
+  background: linear-gradient(120deg, #f4fbf5, #fff 70%);
+}
+
+.camp-hero__visual,
+.spain-hero__visual {
+  position: relative;
+  min-height: 390px;
+  border: 8px solid white;
+  border-radius: 32px;
+  box-shadow: 0 24px 60px #071b4426;
+}
+
+.camp-hero__visual {
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("https://alliancerd.com/wp-content/uploads/2023/08/camping-4303357_1280-3.jpg") center / cover;
+}
+
+.spain-hero {
+  overflow: hidden;
+  background: linear-gradient(120deg, #fff8f3, #fff 70%);
+}
+
+.spain-hero__visual {
+  background:
+    linear-gradient(180deg, transparent 42%, #061c43a8),
+    url("https://alliancerd.com/wp-content/uploads/2025/05/Madrid_3.webp") center / cover;
+}
+
+.camp-steps,
+.spain-process {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.camp-steps article,
+.spain-process article {
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 25px;
+  background: #fff;
+  box-shadow: 0 10px 28px #001b400b;
+}
+
+.camp-steps article > span,
+.spain-process article > span,
+.camp-benefits article > span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 14px;
+  background: #e8f3ff;
+  color: #0869b0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.camp-steps h3,
+.spain-process h3 {
+  margin: 17px 0 8px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.camp-steps p,
+.spain-process p,
+.spain-process ul {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.spain-process ul {
+  display: grid;
+  gap: 8px;
+  padding-left: 18px;
+}
+
+.spain-process li::marker {
+  color: #c81035;
+}
+
+.spain-schedule {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+  margin-top: 20px;
+  border-radius: 16px;
+  padding: 20px 24px;
+  background: #f4f8fc;
+}
+
+.spain-schedule .eyebrow {
+  flex-basis: 100%;
+}
+
+.spain-schedule p {
+  margin: 0;
+  color: #344054;
+  font-size: 14px;
+}
+
+.camp-counselor {
+  padding-block: 74px;
+  background: linear-gradient(120deg, #061c43, #0755a1);
+  color: white;
+}
+
+.camp-counselor__inner {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 52px;
+}
+
+.camp-counselor .eyebrow {
+  color: #80caff;
+}
+
+.camp-counselor h2,
+.spain-locations h2 {
+  margin: 12px 0;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.camp-counselor__inner > p {
+  margin: 0;
+  color: #e0ebf9;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.camp-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.camp-benefits article {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  border: 1px solid #e3eaf1;
+  border-radius: 18px;
+  padding: 20px;
+  background: white;
+}
+
+.camp-benefits article > span {
+  flex: 0 0 42px;
+}
+
+.camp-benefits h3,
+.camp-reasons h3 {
+  margin: 2px 0 7px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.camp-benefits p,
+.camp-reasons p {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.camp-reasons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.camp-reasons article {
+  border: 1px solid #e3eaf1;
+  border-radius: 18px;
+  padding: 22px;
+  background: white;
+  box-shadow: 0 10px 25px #001b4009;
+}
+
+.camp-reasons article > .site-icon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  margin-bottom: 17px;
+  padding: 9px;
+  border-radius: 13px;
+  background: #e8f3ff;
+  color: #0869b0;
+}
+
+.spain-opportunity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.spain-opportunity-grid article,
+.spain-location-cards article {
+  border: 1px solid #e3eaf1;
+  border-radius: 18px;
+  padding: 24px;
+  background: white;
+  box-shadow: 0 10px 25px #001b4009;
+}
+
+.spain-opportunity-grid article > span {
+  color: #c81035;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.spain-opportunity-grid h3,
+.spain-location-cards h3 {
+  margin: 12px 0 7px;
+  color: #071b44;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.spain-opportunity-grid p,
+.spain-location-cards p,
+.spain-locations__copy > p {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.spain-locations {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.spain-location-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.spain-location-cards article:last-child {
+  grid-column: 1 / -1;
+}
+
+.spain-location-cards article > span {
+  color: #c81035;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.spain-housing {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e3eaf1;
+  border-radius: 20px;
+  padding: 25px;
+  background: white;
+}
+
+.spain-housing > .site-icon {
+  flex: 0 0 48px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  padding: 11px;
+  border-radius: 15px;
+  background: #fff0f3;
+  color: #c81035;
+}
+
+.spain-housing p {
+  margin: 0;
+  color: #5e6b80;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.spain-why {
+  padding-block: 78px;
+  background: #f4f8fc;
+}
+
+@media (max-width: 50rem) {
+  .jobs-hero__inner,
+  .jobs-categories,
+  .jobs-salary {
+    grid-template-columns: 1fr;
+  }
+
+  .jobs-hero__inner {
+    gap: 30px;
+  }
+
+  .jobs-salary {
+    gap: 24px;
+  }
+
+  .internship-hero__visual {
+    min-height: 320px;
+  }
+
+  .internship-documents {
+    grid-template-columns: 1fr;
+  }
+
+  .camp-hero__visual,
+  .spain-hero__visual {
+    min-height: 320px;
+  }
+
+  .camp-steps,
+  .spain-process,
+  .spain-locations {
+    grid-template-columns: 1fr;
+  }
+}
+
+#ventajas {
+  scroll-margin-top: 90px;
+}
+
+.advantages-grid {
+  margin-top: 36px;
+}
+
+.advantages-grid article {
+  min-height: 220px;
+}
+
+.advantages-cta {
+  max-width: 820px;
+  margin: 54px auto 0;
+  padding: 36px;
+  border-radius: 22px;
+  background: #071d42;
+  color: #fff;
+  text-align: center;
+}
+
+.advantages-cta h3 {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+}
+
+.advantages-cta p {
+  margin: 0 auto 22px;
+  color: #dbe6f5;
+  line-height: 1.75;
+}
+
+.alliance-footer .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 18px;
+}
+
+.alliance-footer .social-links .social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #dbe6f5;
+  text-decoration: none;
+}
+
+.social-link__icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.social-link__icon--filled {
+  fill: currentColor;
+  stroke: none;
+}
+
+.social-link__dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.alliance-footer .social-link:hover {
+  color: #80caff;
+}
+
+@media (max-width: 700px) {
+  .advantages-grid article {
+    min-height: 0;
+  }
+
+  .advantages-cta {
+    margin-top: 36px;
+    padding: 28px 20px;
+  }
+
+  .alliance-footer .social-links {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .alliance-footer .social-links .social-link {
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    border: 1px solid #dbe6f566;
+    border-radius: 50%;
+    background: #ffffff0a;
+  }
+
+  .social-link__icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .social-link__label {
+    display: none;
+  }
+
+  .camp-counselor__inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .camp-reasons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spain-locations {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 40.625rem) {
+  .jobs-hero__inner {
+    width: calc(100% - 36px);
+    padding-block: 42px;
+  }
+
+  .jobs-hero h1 {
+    font-size: clamp(44px, 12vw, 58px);
+  }
+
+  .jobs-hero p {
+    font-size: 15px;
+  }
+
+  .jobs-hero__image {
+    min-height: 230px;
+    border-width: 5px;
+    border-radius: 22px;
+  }
+
+  .internship-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .camp-hero__visual,
+  .spain-hero__visual {
+    min-height: 280px;
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .camp-benefits,
+  .camp-reasons,
+  .spain-opportunity-grid,
+  .spain-location-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .spain-location-cards article:last-child {
+    grid-column: auto;
+  }
+
+  .camp-counselor {
+    padding-block: 58px;
+  }
+
+  .spain-schedule {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .spain-housing {
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .spain-why {
+    padding-block: 58px;
+  }
+
+  .jobs-category {
+    padding: 24px;
+  }
+
+  .jobs-gallery-section {
+    padding-block: 58px;
+  }
+
+  .jobs-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .jobs-gallery img {
+    height: 240px;
+  }
+
+  .jobs-salary__details {
+    padding: 22px;
+  }
+}

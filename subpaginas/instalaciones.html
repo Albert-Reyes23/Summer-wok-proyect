@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b44" />
+    <meta
+      name="description"
+      content="Conoce las instalaciones de Alliance International, mira el video y explora nuestra galería."
+    />
+    <title>Instalaciones | Alliance International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
+      <a class="brand-logo" href="../index.html#inicio" aria-label="Alliance International inicio">
+        <img src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" />
+      </a>
+            <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-red">Sobre Nosotros&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="../index.html#ventajas">Ventajas</a>
+          <a class="rounded-md p-3 hover:bg-slate-50 font-bold text-brand-red" href="instalaciones.html" aria-current="page">Instalaciones</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Programas&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html">Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="plazas-empleo.html">Plazas de Empleo</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html">Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-camp.html">Summer Camp</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Galer&iacute;a&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+        </div>
+      </div>
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="contacto.html">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-[18px]">
+        <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita.">Escríbenos por WhatsApp →</a>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </div>
+    </header>
+    <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
+        <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
+      <div class="mb-[18px] flex items-center justify-between">
+        <strong>Men&uacute;</strong>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
+      <details open>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold text-brand-red">Sobre Nosotros</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="../index.html#ventajas">Ventajas</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600 font-bold text-brand-red" href="instalaciones.html" aria-current="page">Instalaciones</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Programas</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html">Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="plazas-empleo.html">Plazas de Empleo</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html">Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-camp.html">Summer Camp</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Galer&iacute;a</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+      </details>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="contacto.html">Contacto</a>
+      <a class="whatsapp block px-[10px] py-4 text-[15px] font-extrabold" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita.">Escr&iacute;benos por WhatsApp</a>
+    </aside>
+
+    <main class="program-page">
+      <section class="program-hero facilities-hero" id="inicio">
+        <div class="program-hero__inner">
+          <div class="program-hero__copy">
+            <span class="eyebrow">CONOCE</span>
+            <h1>Nuestras <span>Instalaciones</span></h1>
+            <p class="program-hero__lead">Ven y conoce las mejores instalaciones.</p>
+            <p>Explora nuestros espacios en el video y la galería, y agenda tu cita para conocernos.</p>
+            <div class="program-hero__actions">
+              <a class="program-button program-button--red" href="#galeria">Ver galería ↓</a>
+              <a class="whatsapp program-button program-button--light" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita.">Agendar una cita →</a>
+            </div>
+          </div>
+          <div class="facilities-hero__visual" role="img" aria-label="Vista de las instalaciones de Alliance International">
+            <div class="program-hero__note">
+              <span>ALLIANCE INTERNATIONAL</span>
+              <strong>Conoce</strong>
+              <p>Nuestras instalaciones</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft" aria-labelledby="facilities-video-title">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">RECORRIDO</span>
+            <h2 id="facilities-video-title">Conoce nuestras nuevas instalaciones / Summer Work and Travel 2023.</h2>
+          </header>
+          <div class="facilities-video">
+            <iframe
+              src="https://www.youtube.com/embed/Z2c-7oMgEJI?feature=oembed"
+              title="Conoce nuestras nuevas instalaciones / Summer Work and Travel 2023."
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section facilities-gallery-section" id="galeria" aria-labelledby="facilities-gallery-title">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">GALERÍA</span>
+            <h2 id="facilities-gallery-title">Nuestras Instalaciones</h2>
+            <p>Descubre nuestros espacios en imágenes.</p>
+          </header>
+          <div class="facilities-gallery">
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/f4c5fce3-1ae7-482c-98bb-aae0aabe7a6c.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 1 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/f4c5fce3-1ae7-482c-98bb-aae0aabe7a6c.jpg" alt="Instalaciones de Alliance International, vista 1" fetchpriority="high" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/0fd77171-fa55-43d4-84be-53ca50be5cb2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 2 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/0fd77171-fa55-43d4-84be-53ca50be5cb2.jpg" alt="Instalaciones de Alliance International, vista 2" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/15c7bd94-fcb5-4084-a2a0-24314e5629cb.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 3 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/15c7bd94-fcb5-4084-a2a0-24314e5629cb.jpg" alt="Instalaciones de Alliance International, vista 3" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/58f84b18-d40d-4616-b777-617cde49b00a.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 4 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/58f84b18-d40d-4616-b777-617cde49b00a.jpg" alt="Instalaciones de Alliance International, vista 4" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/7a94e6c5-53b8-45e5-a5b0-e743d40881d0.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 5 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/7a94e6c5-53b8-45e5-a5b0-e743d40881d0.jpg" alt="Instalaciones de Alliance International, vista 5" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/6bc36b37-2b96-417e-bd9b-e2ff182a9d48.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 6 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/6bc36b37-2b96-417e-bd9b-e2ff182a9d48.jpg" alt="Instalaciones de Alliance International, vista 6" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/62383b43-3b16-41c2-8836-70cb89b7a0e2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 7 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/62383b43-3b16-41c2-8836-70cb89b7a0e2.jpg" alt="Instalaciones de Alliance International, vista 7" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/1203497b-5534-4445-8701-a6b55ae1f018.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 8 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/1203497b-5534-4445-8701-a6b55ae1f018.jpg" alt="Instalaciones de Alliance International, vista 8" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/8fe17f9e-6cd5-4a24-8a50-0c12fc3d4c7e.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 9 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/8fe17f9e-6cd5-4a24-8a50-0c12fc3d4c7e.jpg" alt="Instalaciones de Alliance International, vista 9" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/528614d1-ca1c-491a-a100-12aaa3e20920.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 10 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/528614d1-ca1c-491a-a100-12aaa3e20920.jpg" alt="Instalaciones de Alliance International, vista 10" loading="lazy" />
+            </a>
+            <a href="https://alliancerd.com/wp-content/uploads/2023/08/de23b105-1818-41bf-9a2a-631469fd679c.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 11 de las instalaciones">
+              <img src="https://alliancerd.com/wp-content/uploads/2023/08/de23b105-1818-41bf-9a2a-631469fd679c.jpg" alt="Instalaciones de Alliance International, vista 11" loading="lazy" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-cta">
+        <div class="program-container">
+          <span class="eyebrow">CONÓCENOS</span>
+          <h2>Ven y conoce las mejores instalaciones</h2>
+          <a class="whatsapp program-button program-button--red" data-message="Hola, me gustaría agendar una cita para conocer sus instalaciones.">¡Agenda tu cita! →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="alliance-footer">
+      <div class="alliance-container footer-grid">
+        <div><a href="../index.html#inicio" aria-label="Alliance International inicio"><img class="footer-logo" src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><h3>Explora</h3><a href="../index.html#inicio">Inicio</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="instalaciones.html">Instalaciones</a><a href="galeria.html">Galería</a><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
+        <div><h3>Alliance International Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:info@alliancerd.com">info@alliancerd.com</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Alliance International · <a href="#inicio">Volver arriba ↑</a></div>
+    </footer>
+    <a class="whatsapp fixed bottom-6 right-[23px] z-[60] grid h-[58px] w-[58px] place-items-center rounded-full bg-[#15c968] text-[32px] text-white shadow-[0_8px_25px_#0003] max-phone:h-[54px] max-phone:w-[54px]" aria-label="Contactar por WhatsApp" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita."></a>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

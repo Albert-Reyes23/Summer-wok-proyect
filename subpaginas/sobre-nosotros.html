@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b44" />
+    <meta
+      name="description"
+      content="Conoce Alliance International Recruiting Agency, su historia, equipo y oportunidades de intercambio cultural, laboral y educativo."
+    />
+    <title>Sobre Nosotros | Alliance International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
+      <a class="brand-logo" href="../index.html#inicio" aria-label="Alliance International inicio">
+        <img src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" />
+      </a>
+            <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-red">Sobre Nosotros&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50 font-bold text-brand-red" href="sobre-nosotros.html" aria-current="page">Qui&eacute;nes somos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="../index.html#ventajas">Ventajas</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="instalaciones.html">Instalaciones</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Programas&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html">Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="plazas-empleo.html">Plazas de Empleo</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html">Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-camp.html">Summer Camp</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Galer&iacute;a&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+        </div>
+      </div>
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="contacto.html">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-[18px]">
+        <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, deseo más información sobre Alliance International y sus programas.">Escríbenos por WhatsApp →</a>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </div>
+    </header>
+    <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
+        <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
+      <div class="mb-[18px] flex items-center justify-between">
+        <strong>Men&uacute;</strong>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
+      <details open>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold text-brand-red">Sobre Nosotros</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600 font-bold text-brand-red" href="sobre-nosotros.html" aria-current="page">Qui&eacute;nes somos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="../index.html#ventajas">Ventajas</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="instalaciones.html">Instalaciones</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Programas</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html">Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="plazas-empleo.html">Plazas de Empleo</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html">Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-camp.html">Summer Camp</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Galer&iacute;a</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+      </details>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="contacto.html">Contacto</a>
+      <a class="whatsapp block px-[10px] py-4 text-[15px] font-extrabold" data-message="Hola, deseo más información sobre Alliance International y sus programas.">Escr&iacute;benos por WhatsApp</a>
+    </aside>
+
+    <main class="program-page">
+      <section class="program-hero about-hero" id="inicio">
+        <div class="program-hero__inner">
+          <div class="program-hero__copy">
+            <span class="eyebrow">CONOCE NUESTRA HISTORIA</span>
+            <h1>Alliance International <span>Recruiting Agency SRL</span></h1>
+            <p class="program-hero__lead">Oportunidades únicas desde 2007.</p>
+            <p>Promovemos programas de intercambio cultural, laboral y educativo en la República Dominicana. Únete a una experiencia que puede cambiar tu vida.</p>
+            <div class="program-hero__actions">
+              <a class="whatsapp program-button program-button--whatsapp" data-message="Hola, deseo más información sobre Alliance International y sus programas.">Escríbenos por WhatsApp →</a>
+              <a class="program-button program-button--light" href="#equipo">Conoce al equipo ↓</a>
+            </div>
+          </div>
+          <div class="about-hero__visual" role="img" aria-label="Equipo de Alliance International">
+            <div class="program-hero__note">
+              <span>DESDE</span>
+              <strong>2007</strong>
+              <p>Abriendo puertas a nuevas experiencias</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section" aria-labelledby="about-story-title">
+        <div class="program-container about-story">
+          <div>
+            <span class="eyebrow">BIENVENIDOS A ALLIANCE</span>
+            <h2 id="about-story-title">Una experiencia que puede cambiar tu vida</h2>
+          </div>
+          <div class="about-story__copy">
+            <p>Bienvenidos a Alliance International, el destino definitivo para oportunidades únicas. Fundada en 2007 por los Lics. Indira Alcequiez Hernández y José Alberto Pérez Ceballos, nuestra misión es promover programas de intercambio cultural, laboral y educativo en la República Dominicana.</p>
+            <p>Somos la empresa mejor valorada en Google Maps. Únete a nuestros programas de trabajo, pasantías, intercambio cultural, campamentos de verano y más para vivir una experiencia que cambiará tu vida.</p>
+            <a class="about-inline-link" href="instalaciones.html">Conoce nuestras instalaciones →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft" aria-labelledby="about-office-title">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">NUESTRA OFICINA</span>
+            <h2 id="about-office-title">Conoce nuestras instalaciones</h2>
+            <p>Conoce las mejores instalaciones de agencias de intercambio cultural en la República Dominicana.</p>
+          </header>
+          <div class="facilities-video">
+            <iframe
+              src="https://www.youtube.com/embed/Z2c-7oMgEJI?feature=oembed"
+              title="Conoce nuestras nuevas instalaciones / Summer Work and Travel 2023."
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="about-office-action">
+            <a class="program-button program-button--blue" href="instalaciones.html">Explorar instalaciones →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section" id="equipo" aria-labelledby="about-team-title">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">LAS PERSONAS DETRÁS DE ALLIANCE</span>
+            <h2 id="about-team-title">Conoce parte de nuestro equipo</h2>
+            <p>Un equipo comprometido con acompañarte en tu próxima experiencia.</p>
+          </header>
+          <div class="about-team-grid">
+            <article class="about-team-card about-team-card--lead">
+              <span class="about-team-card__initials" aria-hidden="true">IA</span>
+              <h3>Indira Alcequiez</h3>
+              <p>President (CEO)</p>
+            </article>
+            <article class="about-team-card about-team-card--lead">
+              <span class="about-team-card__initials" aria-hidden="true">JP</span>
+              <h3>José A. Pérez</h3>
+              <p>VP Executive</p>
+            </article>
+            <article class="about-team-card">
+              <span class="about-team-card__initials" aria-hidden="true">IN</span>
+              <h3>Indra Nuñez</h3>
+              <p>Encargada Éxito al Cliente</p>
+            </article>
+            <article class="about-team-card">
+              <span class="about-team-card__initials" aria-hidden="true">MG</span>
+              <h3>Marquelis Guzmán</h3>
+              <p>Encargada de Programa</p>
+            </article>
+            <article class="about-team-card">
+              <span class="about-team-card__initials" aria-hidden="true">AM</span>
+              <h3>Adrián Martínez</h3>
+              <p>Encargado de Operaciones</p>
+            </article>
+            <article class="about-team-card">
+              <span class="about-team-card__initials" aria-hidden="true">HB</span>
+              <h3>Hector L. Batista</h3>
+              <p>Encargado de Tecnología</p>
+            </article>
+            <article class="about-team-card">
+              <span class="about-team-card__initials" aria-hidden="true">YP</span>
+              <h3>Yadira Paniagua</h3>
+              <p>Encargada Sponsor</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-cta">
+        <div class="program-container">
+          <span class="eyebrow">DA EL PRÓXIMO PASO</span>
+          <h2>Únete a la aventura</h2>
+          <p class="about-cta-copy">Regístrate y agenda una cita para aplicar a uno de nuestros programas.</p>
+          <a class="whatsapp program-button program-button--whatsapp" data-message="Hola, quiero conocer los programas de Alliance International y agendar una cita.">Escríbenos por WhatsApp →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="alliance-footer">
+      <div class="alliance-container footer-grid">
+        <div><a href="../index.html#inicio" aria-label="Alliance International inicio"><img class="footer-logo" src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><h3>Explora</h3><a href="../index.html#inicio">Inicio</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="instalaciones.html">Instalaciones</a><a href="galeria.html">Galería</a><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
+        <div><h3>Alliance International Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:info@alliancerd.com">info@alliancerd.com</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Alliance International · <a href="#inicio">Volver arriba ↑</a></div>
+    </footer>
+    <a class="whatsapp fixed bottom-6 right-[23px] z-[60] grid h-[58px] w-[58px] place-items-center rounded-full bg-[#15c968] text-[32px] text-white shadow-[0_8px_25px_#0003] max-phone:h-[54px] max-phone:w-[54px]" aria-label="Contactar por WhatsApp" data-message="Hola, deseo más información sobre Alliance International y sus programas."></a>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

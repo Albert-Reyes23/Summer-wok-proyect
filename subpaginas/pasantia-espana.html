@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b44" />
+    <meta
+      name="description"
+      content="Pasantía España: adquiere experiencia profesional en culinaria, hotelería o turismo durante 6 a 12 meses."
+    />
+    <title>Pasantía España | Alliance International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
+      <a class="brand-logo" href="../index.html#inicio" aria-label="Alliance International inicio">
+        <img src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" />
+      </a>
+            <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Sobre Nosotros&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="../index.html#ventajas">Ventajas</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="instalaciones.html">Instalaciones</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-red">Programas&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html">Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="plazas-empleo.html">Plazas de Empleo</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html">Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-camp.html">Summer Camp</a>
+          <a class="rounded-md p-3 hover:bg-slate-50 font-bold text-brand-red" href="pasantia-espana.html" aria-current="page">Pasant&iacute;a Espa&ntilde;a</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Galer&iacute;a&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+        </div>
+      </div>
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="contacto.html">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-[18px]">
+        <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, deseo información sobre la Pasantía España.">Escríbenos por WhatsApp →</a>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </div>
+    </header>
+    <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
+        <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
+      <div class="mb-[18px] flex items-center justify-between">
+        <strong>Men&uacute;</strong>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Sobre Nosotros</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="../index.html#ventajas">Ventajas</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="instalaciones.html">Instalaciones</a>
+      </details>
+      <details open>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold text-brand-red">Programas</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html">Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="plazas-empleo.html">Plazas de Empleo</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html">Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-camp.html">Summer Camp</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600 font-bold text-brand-red" href="pasantia-espana.html" aria-current="page">Pasant&iacute;a Espa&ntilde;a</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Galer&iacute;a</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+      </details>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="contacto.html">Contacto</a>
+      <a class="whatsapp block px-[10px] py-4 text-[15px] font-extrabold" data-message="Hola, deseo información sobre la Pasantía España.">Escr&iacute;benos por WhatsApp</a>
+    </aside>
+
+    <main class="program-page">
+      <section class="spain-hero">
+        <div class="program-hero__inner">
+          <div class="program-hero__copy">
+            <span class="eyebrow">DESARROLLA TU POTENCIAL</span>
+            <h1>Pasantía <span>España</span></h1>
+            <p class="program-hero__lead">Da el siguiente paso en tu carrera profesional.</p>
+            <p>Adquiere experiencia en tu campo académico mientras vives en España, conectas con profesionales europeos y te sumerges en su cultura.</p>
+            <div class="program-hero__actions">
+              <a class="whatsapp program-button program-button--red" data-message="Hola, quiero obtener información y aplicar a la Pasantía España.">Obtener información →</a>
+              <a class="program-button program-button--light" href="#areas">Ver áreas disponibles</a>
+            </div>
+          </div>
+          <div class="spain-hero__visual" role="img" aria-label="Madrid, España">
+            <div class="program-hero__note"><span>EXPERIENCIA PROFESIONAL</span><strong>6–12</strong><p>Meses en España</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container program-overview">
+          <div><span class="eyebrow">EUROPA · FORMACIÓN INTERNACIONAL</span><h2>Una experiencia para crecer</h2></div>
+          <div class="program-overview__copy">
+            <p>El programa está diseñado para estudiantes universitarios activos o recién graduados (con no más de 22 meses desde su egreso) que desean adquirir experiencia profesional en su campo académico mientras viven en España.</p>
+            <p>La pasantía dura entre 6 y 12 meses y ofrece una oportunidad de crecimiento profesional, cultural y personal.</p>
+            <p>Podrás desarrollar habilidades en un entorno internacional, conectar con empresas y profesionales europeos e integrarte a la cultura, historia y modernidad de España.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">PERFIL DEL PARTICIPANTE</span><h2>Requisitos del programa</h2><p>Revisa los criterios antes de iniciar tu aplicación.</p></header>
+          <div class="program-card-grid">
+            <article class="program-info-card"><span class="program-info-card__number">01</span><h3>Mayor de 18 años</h3><p>El participante debe tener al menos 18 años.</p></article>
+            <article class="program-info-card"><span class="program-info-card__number">02</span><h3>Estudiante o recién graduado</h3><p>Universitario activo o graduado con no más de 22 meses desde su egreso.</p></article>
+            <article class="program-info-card"><span class="program-info-card__number">03</span><h3>Experiencia deseable</h3><p>Preferiblemente con experiencia previa en hotelería o gastronomía.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">PROCEDIMIENTO</span><h2>Tu proceso paso a paso</h2><p>Una vez completes tu registro en la plataforma, podrás agendar tu entrevista presencial o virtual.</p></header>
+          <div class="spain-process">
+            <article><span>01</span><h3>Evaluación inicial</h3><p>Conoceremos tus habilidades y experiencia en el área.</p></article>
+            <article><span>02</span><h3>Prepara tus documentos</h3><ul><li>Copia de tu cédula.</li><li>Horario universitario e historial académico, si aplica.</li><li>Copia del título y récord de notas, si eres graduado.</li><li>El costo de la entrevista.</li></ul></article>
+            <article><span>03</span><h3>Agenda tu entrevista</h3><p>Completa el registro en la plataforma y selecciona la modalidad de entrevista que prefieras.</p></article>
+          </div>
+          <div class="spain-schedule"><span class="eyebrow">HORARIO DE ATENCIÓN</span><p><strong>Lunes a viernes:</strong> 08:30 a. m. – 05:30 p. m.</p><p><strong>Sábados:</strong> 09:00 a. m. – 12:30 p. m.</p></div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft" id="areas">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">OPORTUNIDADES EN ESPAÑA</span><h2>Áreas que aplican</h2><p>Plazas en restaurantes y hoteles, con experiencia práctica en áreas de gastronomía y hotelería.</p></header>
+          <div class="spain-opportunity-grid">
+            <article><span>01</span><h3>Culinaria</h3><p>Cocina caliente y fría, pase y emplatado; técnicas, ritmo y trabajo en equipo.</p></article>
+            <article><span>02</span><h3>Hotelería</h3><p>Servicio en sala, atención al cliente, front desk y recepción.</p></article>
+            <article><span>03</span><h3>Turismo</h3><p>Entornos de alto flujo turístico y experiencia directa en destinos españoles.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container spain-locations">
+          <div class="spain-locations__copy"><span class="eyebrow">DESTINOS CON ENCANTO</span><h2>Ubicaciones y plazas destacadas</h2><p>Trabajarás en restaurantes de alta cocina, incluidas opciones con estrella Michelin, y hoteles de costa con alto flujo turístico. Son oportunidades ideales para perfiles de gastronomía y hotelería.</p></div>
+          <div class="spain-location-cards">
+            <article><span>GALICIA</span><h3>Sanxenxo, Pontevedra</h3><p>Entorno costero con temporada alta de turismo.</p></article>
+            <article><span>ASTURIAS</span><h3>Cocina de autor</h3><p>Producto local de mar y montaña.</p></article>
+            <article><span>ESPAÑA</span><h3>Más destinos</h3><p>Oportunidades en muchos más lugares por todo España.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft">
+        <div class="program-container spain-locations">
+          <div class="spain-locations__copy"><span class="eyebrow">ANTES DE LLEGAR</span><h2>Alojamiento</h2></div>
+          <div class="spain-housing"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z" /></svg><p>El empleador indica y gestiona tu alojamiento al llegar. La comida se brinda durante tu turno de trabajo. Recibirás instrucciones y llaves en destino.</p></div>
+        </div>
+      </section>
+
+      <section class="spain-why">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">¿POR QUÉ ALLIANCE?</span><h2>Una experiencia formativa real</h2><p>Empleadores confiables, acompañamiento durante el proceso y plazas alineadas a tu perfil. Aprende haciendo y mejora tu empleabilidad internacional.</p></header>
+          <div class="camp-reasons">
+            <article><span aria-hidden="true">↗</span><h3>Ventajas de aplicar</h3><p>Impulsa tu currículum con experiencia en Europa, entornos exigentes y marcas reconocidas. Posibles rotaciones por áreas y referencias para tus próximos empleos.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" /></svg><h3>Plazas destacadas</h3><p>Restaurantes de alta cocina, incluidos algunos con estrella Michelin, y hoteles costeros con alto flujo turístico.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" /></svg><h3>Acompañamiento</h3><p>Al completar tu aplicación, te guiamos en la documentación y en la preparación previa a tu llegada.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-cta">
+        <div class="program-container"><span class="eyebrow">CUPOS LIMITADOS · SELECCIÓN CONTINUA</span><h2>Desbloquea tu próxima etapa profesional</h2><p>Aplica a la Pasantía España y da el siguiente paso en tu carrera.</p><a class="whatsapp program-button program-button--red" data-message="Hola, deseo aplicar a la Pasantía España. ¿Me pueden orientar sobre los cupos y el proceso?">Comenzar aplicación →</a></div>
+      </section>
+    </main>
+
+    <footer class="alliance-footer">
+      <div class="alliance-container footer-grid">
+        <div><a href="../index.html#inicio" aria-label="Alliance International inicio"><img class="footer-logo" src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><h3>Servicios</h3><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
+        <div><h3>Alliance International Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:info@alliancerd.com">info@alliancerd.com</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Alliance International · <a href="../index.html#inicio">Volver al inicio ↑</a></div>
+    </footer>
+    <a class="whatsapp fixed bottom-6 right-[23px] z-[60] grid h-[58px] w-[58px] place-items-center rounded-full bg-[#15c968] text-[32px] text-white shadow-[0_8px_25px_#0003] max-phone:h-[54px] max-phone:w-[54px]" aria-label="Contactar por WhatsApp" data-message="Hola, deseo información sobre la Pasantía España."></a>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

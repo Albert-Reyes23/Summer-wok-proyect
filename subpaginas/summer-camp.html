@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b44" />
+    <meta
+      name="description"
+      content="Summer Camp USA: trabaja como Camp Counselor, comparte tus habilidades y vive un verano de intercambio cultural."
+    />
+    <title>Summer Camp USA | Alliance International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
+      <a class="brand-logo" href="../index.html#inicio" aria-label="Alliance International inicio">
+        <img src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" />
+      </a>
+            <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Sobre Nosotros&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="../index.html#ventajas">Ventajas</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="instalaciones.html">Instalaciones</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-red">Programas&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html">Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="plazas-empleo.html">Plazas de Empleo</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html">Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50 font-bold text-brand-red" href="summer-camp.html" aria-current="page">Summer Camp</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+        </div>
+      </div>
+      <div class="group relative">
+        <button type="button" class="whitespace-nowrap border-0 bg-transparent text-[13px] font-bold text-brand-navy">Galer&iacute;a&#9662;</button>
+        <div class="invisible absolute left-0 top-full z-10 hidden min-w-[230px] rounded-xl bg-white p-3 shadow-[0_14px_30px_#001b4020] group-hover:visible group-hover:grid group-focus-within:visible group-focus-within:grid">
+          <a class="rounded-md p-3 hover:bg-slate-50" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+          <a class="rounded-md p-3 hover:bg-slate-50" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+        </div>
+      </div>
+        <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="contacto.html">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-[18px]">
+        <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, deseo información sobre Summer Camp USA.">Escríbenos por WhatsApp →</a>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </div>
+    </header>
+    <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
+        <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
+      <div class="mb-[18px] flex items-center justify-between">
+        <strong>Men&uacute;</strong>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Sobre Nosotros</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="sobre-nosotros.html">Qui&eacute;nes somos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="../index.html#ventajas">Ventajas</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="instalaciones.html">Instalaciones</a>
+      </details>
+      <details open>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold text-brand-red">Programas</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html">Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="plazas-empleo.html">Plazas de Empleo</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html">Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600 font-bold text-brand-red" href="summer-camp.html" aria-current="page">Summer Camp</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="pasantia-espana.html">Pasant&iacute;a Espa&ntilde;a</a>
+      </details>
+      <details>
+        <summary class="block cursor-pointer border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold">Galer&iacute;a</summary>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="summer-work.html#experiencias">Experiencias Summer Work</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="internship-trainee.html#experiencias">Experiencias Internship / Trainee</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#ferias-empleos">Feria de Empleos</a>
+        <a class="block px-6 py-[11px] text-sm text-slate-600" href="galeria.html#entrevistas-consulares">Entrevistas Consulares</a>
+      </details>
+      <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="contacto.html">Contacto</a>
+      <a class="whatsapp block px-[10px] py-4 text-[15px] font-extrabold" data-message="Hola, deseo información sobre Summer Camp USA.">Escr&iacute;benos por WhatsApp</a>
+    </aside>
+
+    <main class="program-page">
+      <section class="camp-hero">
+        <div class="program-hero__inner">
+          <div class="program-hero__copy">
+            <span class="eyebrow">DESARROLLA TU POTENCIAL</span>
+            <h1>Summer Camp <span>USA</span></h1>
+            <p class="program-hero__lead">Vive un verano inolvidable en Estados Unidos.</p>
+            <p>Una experiencia única y emocionante para trabajar como Camp Counselor y compartir tus habilidades con niños y jóvenes.</p>
+            <div class="program-hero__actions">
+              <a class="whatsapp program-button program-button--red" data-message="Hola, quiero información y asistencia para aplicar a Summer Camp USA.">Solicitar información →</a>
+              <a class="program-button program-button--light" href="#requisitos">Ver requisitos</a>
+            </div>
+          </div>
+          <div class="camp-hero__visual" role="img" aria-label="Campamento de verano al aire libre">
+            <div class="program-hero__note"><span>VERANO EN ESTADOS UNIDOS</span><strong>9</strong><p>Semanas de experiencia</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container program-overview">
+          <div><span class="eyebrow">INTERCAMBIO CULTURAL</span><h2>¿Qué es Summer Camp USA?</h2></div>
+          <div class="program-overview__copy">
+            <p>Summer Camp USA es un programa de intercambio cultural que te brinda la oportunidad de trabajar como Camp Counselor en un campamento de verano en Estados Unidos.</p>
+            <p>Durante aproximadamente nueve semanas, formarás parte de un equipo dedicado a crear experiencias memorables para niños y jóvenes, con actividades al aire libre, juegos, canciones y mucho más.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft" id="requisitos">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">PERFIL DEL PARTICIPANTE</span>
+            <h2>Requisitos del programa</h2>
+            <p>Estas son las cualidades y aptitudes necesarias para participar.</p>
+          </header>
+          <div class="program-card-grid camp-requirements">
+            <article class="program-info-card"><span class="program-info-card__number">01</span><h3>Edad</h3><p>Entre 18 y 28 años.</p></article>
+            <article class="program-info-card"><span class="program-info-card__number">02</span><h3>Inglés</h3><p>Conocimientos intermedios o avanzados.</p></article>
+            <article class="program-info-card"><span class="program-info-card__number">03</span><h3>Experiencia y habilidades</h3><p>Experiencia con grupos sociales (niños, jóvenes, grupos religiosos o deportivos); ser estudiante o maestro; o poseer habilidades especializadas.</p></article>
+            <article class="program-info-card"><span class="program-info-card__number">04</span><h3>Entusiasmo</h3><p>Habilidad y disposición para trabajar con jóvenes y niños.</p></article>
+          </div>
+          <div class="program-details camp-eligibility">
+            <details>
+              <summary>Criterios de elegibilidad adicionales</summary>
+              <ul>
+                <li>Demostrar fluidez y dominio del inglés en una entrevista realizada por un miembro del personal de Alliance.</li>
+                <li>Tras la aprobación de Alliance, recibir al menos una oferta de empleo de un campamento asociado y aprobado por el sponsor correspondiente.</li>
+                <li>Enviar al menos dos referencias de un empleador o maestro actual o anterior. Si aplicas por una habilidad especializada, al menos una referencia debe enfocarse en ella.</li>
+                <li>Viajar con un fondo mínimo de US$1,500 para utilizarlo si es necesario.</li>
+                <li>Presentar una verificación de antecedentes penales de tu país de origen, vigente dentro de los últimos seis meses.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container">
+          <header class="program-heading">
+            <span class="eyebrow">CÓMO APLICAR</span>
+            <h2>Tres pasos para comenzar</h2>
+            <p>Una vez completes tu registro en la plataforma, podrás agendar tu entrevista.</p>
+          </header>
+          <div class="camp-steps">
+            <article><span>01</span><h3>Accede</h3><p>Crea tu usuario en la plataforma Alliance en Línea.</p></article>
+            <article><span>02</span><h3>Activa tu cuenta</h3><p>Activa tu cuenta y completa el formulario con tus datos.</p></article>
+            <article><span>03</span><h3>Agenda tu entrevista</h3><p>Programa una cita para la fecha que te convenga y evalúate con nuestro equipo.</p></article>
+          </div>
+          <div class="program-interview">
+            <div><span class="eyebrow">ENTREVISTA</span><h3>Elige modalidad presencial o virtual</h3><p>Agenda tu cita desde la plataforma. Si necesitas ayuda, nuestro equipo puede orientarte.</p></div>
+            <a class="whatsapp program-button program-button--blue" data-message="Hola Alliance, necesito asistencia para registrarme y agendar mi entrevista para Summer Camp USA.">Solicitar asistencia →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="camp-counselor">
+        <div class="program-container camp-counselor__inner">
+          <div><span class="eyebrow">TU PAPEL EN EL CAMPAMENTO</span><h2>¿Qué haré como Camp Counselor?</h2></div>
+          <p>Como asistente de campamento, tendrás la responsabilidad de ayudar a que niños y jóvenes disfruten de una experiencia divertida y segura. Participarás en la organización de deportes y juegos, artes y manualidades, y podrás enseñar tus habilidades y pasiones, desde fútbol o natación hasta teatro o música.</p>
+        </div>
+      </section>
+
+      <section class="program-section program-section--soft">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">UNA EXPERIENCIA COMPLETA</span><h2>Beneficios del programa</h2></header>
+          <div class="camp-benefits">
+            <article><span>01</span><div><h3>Alojamiento y comida</h3><p>Proporcionados por el campamento.</p></div></article>
+            <article><span>02</span><div><h3>Salario competitivo</h3><p>Para el programa de nueve semanas.</p></div></article>
+            <article><span>03</span><div><h3>Experiencia y liderazgo</h3><p>Experiencia laboral enriquecedora y desarrollo de habilidades de liderazgo y trabajo en equipo.</p></div></article>
+            <article><span>04</span><div><h3>Explora Estados Unidos</h3><p>Oportunidad de explorar y viajar por Estados Unidos durante el verano.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section">
+        <div class="program-container">
+          <header class="program-heading"><span class="eyebrow">CRECE DENTRO Y FUERA DEL CAMPAMENTO</span><h2>¿Por qué elegir Summer Camp USA?</h2></header>
+          <div class="camp-reasons">
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" /></svg><h3>Experiencia internacional</h3><p>Sumérgete en una nueva cultura y estilo de vida, conoce personas de todo el mundo y descubre otras perspectivas y tradiciones.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M3.5 19v-1a5.5 5.5 0 0 1 11 0v1m0-4a4 4 0 0 1 6 3.5v.5" /></svg><h3>Habilidades sociales</h3><p>Interactúa con campistas y colegas de distintas culturas, fortalece tu comunicación, resuelve conflictos y fomenta un ambiente inclusivo.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8l8-5Zm0 5v8m-7-4h14" /></svg><h3>Resiliencia</h3><p>Desarrolla adaptabilidad y aprende a resolver desafíos cotidianos de forma creativa y eficiente.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" /></svg><h3>Crecimiento personal</h3><p>Supera obstáculos, lidera actividades y ayuda a los campistas; desarrolla confianza y autoestima.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2" /></svg><h3>Redes profesionales</h3><p>Conecta con asistentes de campamento de diferentes países y crea relaciones valiosas para oportunidades futuras.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-9m0 3C7 15 4 12 4 8c0-2 1.5-3 3-3 2 0 3 2 3 4 0-4 2-6 4-6 2 0 3 1.5 3 3.5 0 3.5-2 5.5-5 5.5m0 2c5 0 8-3 8-7 0-2-1.5-3-3-3-2 0-3 2-3 4" /></svg><h3>Conexión con la naturaleza</h3><p>Disfruta paisajes y actividades al aire libre, lejos de la rutina urbana.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" /></svg><h3>Diversión y aventura</h3><p>Participa en fogatas, excursiones, juegos y eventos temáticos.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.8 8.6c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.2Z" /></svg><h3>Amistades para toda la vida</h3><p>Comparte el verano con campistas y otros asistentes, creando lazos y recuerdos inolvidables.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-cta">
+        <div class="program-container"><span class="eyebrow">DESBLOQUEA UN MUNDO DE POSIBILIDADES</span><h2>Únete a la aventura y crea tu propia experiencia</h2><a class="whatsapp program-button program-button--red" data-message="Hola, quiero aplicar al programa Summer Camp USA. ¿Me pueden orientar?">Quiero aplicar →</a></div>
+      </section>
+    </main>
+
+    <footer class="alliance-footer">
+      <div class="alliance-container footer-grid">
+        <div><a href="../index.html#inicio" aria-label="Alliance International inicio"><img class="footer-logo" src="https://alliancerd.com/wp-content/uploads/2024/06/weysetc.png" alt="Alliance International" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><h3>Servicios</h3><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
+        <div><h3>Alliance International Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:info@alliancerd.com">info@alliancerd.com</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 Alliance International · <a href="../index.html#inicio">Volver al inicio ↑</a></div>
+    </footer>
+    <a class="whatsapp fixed bottom-6 right-[23px] z-[60] grid h-[58px] w-[58px] place-items-center rounded-full bg-[#15c968] text-[32px] text-white shadow-[0_8px_25px_#0003] max-phone:h-[54px] max-phone:w-[54px]" aria-label="Contactar por WhatsApp" data-message="Hola, deseo información sobre Summer Camp USA."></a>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>
