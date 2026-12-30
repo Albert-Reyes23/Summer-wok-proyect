@@ -9,18 +9,12 @@
       content="Summer Camp USA: trabaja como Camp Counselor, comparte tus habilidades y vive un verano de intercambio cultural."
     />
     <title>Summer Camp USA | Summer Work Al</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
     <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
       <a class="brand-logo" href="../index.html#inicio" aria-label="Summer Work Al inicio">
-        <img src="../assets/team-group.jpg" alt="Summer Work Al" />
+        <img src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" />
       </a>
             <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
         <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
@@ -55,14 +49,14 @@
       </nav>
       <div class="flex items-center gap-[18px]">
         <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, deseo información sobre Summer Camp USA.">Escríbenos por WhatsApp →</a>
-        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg></button>
       </div>
     </header>
     <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
         <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
       <div class="mb-[18px] flex items-center justify-between">
         <strong>Men&uacute;</strong>
-        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6l12 12" /></svg></button>
       </div>
       <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
       <details>
@@ -103,7 +97,7 @@
               <a class="program-button program-button--light" href="#requisitos">Ver requisitos</a>
             </div>
           </div>
-          <div class="camp-hero__visual" role="img" aria-label="Campamento de verano al aire libre">
+          <div class="camp-hero__visual" role="img" aria-label="Imagen ilustrativa de un campamento de verano al aire libre">
             <div class="program-hero__note"><span>VERANO EN ESTADOS UNIDOS</span><strong>9</strong><p>Semanas de experiencia</p></div>
           </div>
         </div>
@@ -189,28 +183,76 @@
         <div class="program-container">
           <header class="program-heading"><span class="eyebrow">CRECE DENTRO Y FUERA DEL CAMPAMENTO</span><h2>¿Por qué elegir Summer Camp USA?</h2></header>
           <div class="camp-reasons">
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" /></svg><h3>Experiencia internacional</h3><p>Sumérgete en una nueva cultura y estilo de vida, conoce personas de todo el mundo y descubre otras perspectivas y tradiciones.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M3.5 19v-1a5.5 5.5 0 0 1 11 0v1m0-4a4 4 0 0 1 6 3.5v.5" /></svg><h3>Habilidades sociales</h3><p>Interactúa con campistas y colegas de distintas culturas, fortalece tu comunicación, resuelve conflictos y fomenta un ambiente inclusivo.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8l8-5Zm0 5v8m-7-4h14" /></svg><h3>Resiliencia</h3><p>Desarrolla adaptabilidad y aprende a resolver desafíos cotidianos de forma creativa y eficiente.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" /></svg><h3>Crecimiento personal</h3><p>Supera obstáculos, lidera actividades y ayuda a los campistas; desarrolla confianza y autoestima.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2" /></svg><h3>Redes profesionales</h3><p>Conecta con asistentes de campamento de diferentes países y crea relaciones valiosas para oportunidades futuras.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-9m0 3C7 15 4 12 4 8c0-2 1.5-3 3-3 2 0 3 2 3 4 0-4 2-6 4-6 2 0 3 1.5 3 3.5 0 3.5-2 5.5-5 5.5m0 2c5 0 8-3 8-7 0-2-1.5-3-3-3-2 0-3 2-3 4" /></svg><h3>Conexión con la naturaleza</h3><p>Disfruta paisajes y actividades al aire libre, lejos de la rutina urbana.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" /></svg><h3>Diversión y aventura</h3><p>Participa en fogatas, excursiones, juegos y eventos temáticos.</p></article>
-            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.8 8.6c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.8 2.2Z" /></svg><h3>Amistades para toda la vida</h3><p>Comparte el verano con campistas y otros asistentes, creando lazos y recuerdos inolvidables.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" /></svg><h3>Experiencia internacional</h3><p>Sumérgete en una nueva cultura y estilo de vida, conoce personas de todo el mundo y descubre otras perspectivas y tradiciones.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" /></svg><h3>Habilidades sociales</h3><p>Interactúa con campistas y colegas de distintas culturas, fortalece tu comunicación, resuelve conflictos y fomenta un ambiente inclusivo.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" /></svg><h3>Resiliencia</h3><p>Desarrolla adaptabilidad y aprende a resolver desafíos cotidianos de forma creativa y eficiente.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z" /></svg><h3>Crecimiento personal</h3><p>Supera obstáculos, lidera actividades y ayuda a los campistas; desarrolla confianza y autoestima.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z" /></svg><h3>Redes profesionales</h3><p>Conecta con asistentes de campamento de diferentes países y crea relaciones valiosas para oportunidades futuras.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg><h3>Conexión con la naturaleza</h3><p>Disfruta paisajes y actividades al aire libre, lejos de la rutina urbana.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z" /></svg><h3>Diversión y aventura</h3><p>Participa en fogatas, excursiones, juegos y eventos temáticos.</p></article>
+            <article><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" /></svg><h3>Amistades para toda la vida</h3><p>Comparte el verano con campistas y otros asistentes, creando lazos y recuerdos inolvidables.</p></article>
           </div>
         </div>
       </section>
 
+      <section class="lead-form-section" id="solicitud-programa" aria-labelledby="summer-camp-form-title">
+        <div class="program-container lead-form-layout">
+          <header class="lead-form-intro">
+            <span class="eyebrow">SUMMER CAMP</span>
+            <h2 id="summer-camp-form-title">Inicia tu preinscripción</h2>
+            <p>Déjanos tus datos y cuéntanos cuándo te gustaría participar. Este formulario es el primer paso para recibir orientación.</p>
+            <p class="lead-form-required-note">Los campos marcados con * son obligatorios.</p>
+          </header>
+          <form class="lead-form lead-form-card" action="/api/form-submissions" method="post" data-submission-form>
+            <input type="hidden" name="form_type" value="program_preapplication">
+            <input type="hidden" name="source_page" value="summer-camp">
+            <input type="hidden" name="program" value="summer-camp">
+            <div class="lead-form__fields">
+              <div class="lead-form__field">
+                <label for="summer-camp-name">Nombre completo <span aria-hidden="true">*</span></label>
+                <input id="summer-camp-name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="summer-camp-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                <input id="summer-camp-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="summer-camp-email">Correo electrónico</label>
+                <input id="summer-camp-email" name="email" type="email" autocomplete="email">
+              </div>
+              <div class="lead-form__field">
+                <label for="summer-camp-season">¿Cuándo te gustaría participar? <span aria-hidden="true">*</span></label>
+                <select id="summer-camp-season" name="start_period" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="proxima-temporada">Próxima temporada</option>
+                  <option value="mas-informacion">Aún estoy explorando opciones</option>
+                </select>
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="summer-camp-message">¿Qué te gustaría saber?</label>
+                <textarea id="summer-camp-message" name="message" rows="4"></textarea>
+              </div>
+              <label class="lead-form__consent lead-form__field--full">
+                <input type="checkbox" name="consent" value="true" required>
+                <span>Acepto que Summer Work Al me contacte sobre esta preinscripción. *</span>
+              </label>
+            </div>
+            <button class="lead-form__submit" type="submit">Solicitar orientación</button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
       <section class="program-cta">
-        <div class="program-container"><span class="eyebrow">DESBLOQUEA UN MUNDO DE POSIBILIDADES</span><h2>Únete a la aventura y crea tu propia experiencia</h2><a class="whatsapp program-button program-button--red" data-message="Hola, quiero aplicar al programa Summer Camp USA. ¿Me pueden orientar?">Quiero aplicar →</a></div>
+        <div class="program-container"><span class="eyebrow">DESBLOQUEA UN MUNDO DE POSIBILIDADES</span><h2>Únete a la aventura y crea tu propia experiencia</h2><a class="program-button program-button--red" href="#solicitud-programa">Quiero iniciar mi preinscripción →</a></div>
       </section>
     </main>
 
     <footer class="summer-work-al-footer">
       <div class="summer-work-al-container footer-grid">
-        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/team-group.jpg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
         <div><h3>Servicios</h3><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
-        <div><h3>Summer Work Al Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:">Summer Work Al</a></div>
+        <div><h3>Summer Work Al Recruiting Agency</h3><p>Torre Dominique II, Evaristo Morales, Santo Domingo, República Dominicana</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:">Summer Work Al</a></div>
       </div>
       <div class="footer-bottom">© 2026 Summer Work Al · <a href="../index.html#inicio">Volver al inicio ↑</a></div>
     </footer>

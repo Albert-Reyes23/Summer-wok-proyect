@@ -9,18 +9,12 @@
       content="Conoce las instalaciones de Summer Work Al, mira el video y explora nuestra galería."
     />
     <title>Instalaciones | Summer Work Al</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
     <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
       <a class="brand-logo" href="../index.html#inicio" aria-label="Summer Work Al inicio">
-        <img src="../assets/team-group.jpg" alt="Summer Work Al" />
+        <img src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" />
       </a>
             <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
         <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
@@ -55,14 +49,14 @@
       </nav>
       <div class="flex items-center gap-[18px]">
         <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita.">Escríbenos por WhatsApp →</a>
-        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg></button>
       </div>
     </header>
     <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
         <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
       <div class="mb-[18px] flex items-center justify-between">
         <strong>Men&uacute;</strong>
-        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6l12 12" /></svg></button>
       </div>
       <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
       <details open>
@@ -103,7 +97,7 @@
               <a class="whatsapp program-button program-button--light" data-message="Hola, me gustaría conocer sus instalaciones y agendar una cita.">Agendar una cita →</a>
             </div>
           </div>
-          <div class="facilities-hero__visual" role="img" aria-label="Vista de las instalaciones de Summer Work Al">
+          <div class="facilities-hero__visual" role="img" aria-label="Imagen ilustrativa de un espacio de oficina">
             <div class="program-hero__note">
               <span>Summer Work Al</span>
               <strong>Conoce</strong>
@@ -117,17 +111,15 @@
         <div class="program-container">
           <header class="program-heading">
             <span class="eyebrow">RECORRIDO</span>
-            <h2 id="facilities-video-title">Conoce nuestras nuevas instalaciones / Summer Work and Travel 2023.</h2>
+            <h2 id="facilities-video-title">Un vistazo a espacios de trabajo y atención</h2>
+            <p>Imágenes ilustrativas para completar la presentación mientras se integran fotos propias.</p>
           </header>
           <div class="facilities-video">
-            <iframe
-              src="https://www.youtube.com/embed/Z2c-7oMgEJI?feature=oembed"
-              title="Conoce nuestras nuevas instalaciones / Summer Work and Travel 2023."
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <img
+              src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+              alt="Imagen ilustrativa de un espacio de oficina amplio y luminoso"
+              fetchpriority="high"
+            />
           </div>
         </div>
       </section>
@@ -137,41 +129,35 @@
           <header class="program-heading">
             <span class="eyebrow">GALERÍA</span>
             <h2 id="facilities-gallery-title">Nuestras Instalaciones</h2>
-            <p>Descubre nuestros espacios en imágenes.</p>
+            <p>Galería ilustrativa de espacios de oficina; puedes sustituir estas URLs por fotos reales de las instalaciones.</p>
           </header>
           <div class="facilities-gallery">
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 1 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 1" fetchpriority="high" />
+            <a href="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 1 de oficina">
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una oficina abierta con mesas de trabajo" fetchpriority="high" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 2 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 2" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 2 de oficina">
+              <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una sala de reuniones moderna" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 3 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 3" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 3 de oficina">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una zona de trabajo compartida" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 4 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 4" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 4 de oficina">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de un equipo reunido en la oficina" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 5 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 5" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 5 de oficina">
+              <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de personas trabajando juntas" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 6 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 6" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 6 de oficina">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una reunión de equipo" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 7 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 7" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 7 de oficina">
+              <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una conversación en una sala de reuniones" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 8 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 8" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 8 de oficina">
+              <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de una sesión de trabajo en equipo" loading="lazy" />
             </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 9 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 9" loading="lazy" />
-            </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 10 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 10" loading="lazy" />
-            </a>
-            <a href="../assets/team-group.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto 11 de las instalaciones">
-              <img src="../assets/team-group.jpg" alt="Instalaciones de Summer Work Al, vista 11" loading="lazy" />
+            <a href="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" target="_blank" rel="noopener noreferrer" aria-label="Ampliar imagen ilustrativa 9 de oficina">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Imagen ilustrativa de un espacio abierto para recibir visitantes" loading="lazy" />
             </a>
           </div>
         </div>
@@ -188,9 +174,9 @@
 
     <footer class="summer-work-al-footer">
       <div class="summer-work-al-container footer-grid">
-        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/team-group.jpg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
         <div><h3>Explora</h3><a href="../index.html#inicio">Inicio</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="instalaciones.html">Instalaciones</a><a href="galeria.html">Galería</a><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
-        <div><h3>Summer Work Al Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:">Summer Work Al</a></div>
+        <div><h3>Summer Work Al Recruiting Agency</h3><p>Torre Dominique II, Evaristo Morales, Santo Domingo, República Dominicana</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="mailto:">Summer Work Al</a></div>
       </div>
       <div class="footer-bottom">© 2026 Summer Work Al · <a href="#inicio">Volver arriba ↑</a></div>
     </footer>

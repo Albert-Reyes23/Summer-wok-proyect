@@ -6,21 +6,15 @@
     <meta name="theme-color" content="#071b44" />
     <meta
       name="description"
-      content="Contacta a Summer Work Al, agenda una entrevista y encuentra nuestras oficinas en Torre Forum."
+      content="Contacta a Summer Work Al, agenda una entrevista y encuentra nuestras oficinas en Torre Dominique II, Evaristo Morales."
     />
     <title>Contacto | Summer Work Al</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
     <header class="sticky top-0 z-50 flex h-20 items-center justify-between gap-5 bg-white px-[4%] shadow-[0_3px_20px_#001b4010]">
       <a class="brand-logo" href="../index.html#inicio" aria-label="Summer Work Al inicio">
-        <img src="../assets/team-group.jpg" alt="Summer Work Al" />
+        <img src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" />
       </a>
             <nav class="hidden items-center gap-[26px] nav:flex" aria-label="Navegaci?n principal">
         <a class="whitespace-nowrap text-[13px] font-bold hover:text-brand-red" href="../index.html#inicio">Inicio</a>
@@ -55,14 +49,14 @@
       </nav>
       <div class="flex items-center gap-[18px]">
         <a class="whatsapp hidden items-center justify-center rounded-full bg-[#15c968] px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white nav:inline-flex" data-message="Hola, deseo más información sobre los programas de Summer Work Al.">Escríbenos por WhatsApp →</a>
-        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+        <button class="rounded-xl border border-slate-300 bg-white px-[13px] py-[9px] text-[23px] nav:hidden" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg></button>
       </div>
     </header>
     <div class="backdrop invisible fixed inset-0 z-[100] hidden bg-[#00122c99] opacity-0 transition duration-300 nav:hidden max-nav:block" id="backdrop"></div>
         <aside class="drawer fixed right-0 top-0 z-[101] hidden h-dvh w-[min(88vw,370px)] overflow-auto bg-white p-6 shadow-[-10px_0_35px_#0002] transition-transform duration-300 nav:hidden max-nav:block" id="drawer" aria-label="Men&uacute; m?vil">
       <div class="mb-[18px] flex items-center justify-between">
         <strong>Men&uacute;</strong>
-        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+        <button class="border-0 bg-transparent text-[23px]" id="menuClose" aria-label="Cerrar men?"><svg class="site-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6l12 12" /></svg></button>
       </div>
       <a class="block border-b border-slate-100 px-[10px] py-4 text-[15px] font-extrabold" href="../index.html#inicio">Inicio</a>
       <details>
@@ -103,10 +97,10 @@
               <a class="program-button program-button--light" href="#entrevista">Agenda tu entrevista ↗</a>
             </div>
           </div>
-          <div class="contact-hero__visual" role="img" aria-label="Edificio Torre Forum, sede de Summer Work Al">
+          <div class="contact-hero__visual" role="img" aria-label="Imagen ilustrativa de una conversación de orientación profesional">
             <div class="program-hero__note">
               <span>VISÍTANOS EN</span>
-              <strong>Torre Forum</strong>
+              <strong>Torre Dominique II</strong>
               <p>Santo Domingo, República Dominicana</p>
             </div>
           </div>
@@ -153,12 +147,62 @@
         <div class="program-container contact-interview">
           <div class="contact-interview__copy">
             <span class="eyebrow">EMPEZAR</span>
-            <h2 id="contact-interview-title">Agenda tu entrevista</h2>
-            <p>Ponte en contacto con nosotros para coordinar tu entrevista. Escríbenos por WhatsApp y nuestro equipo te orientará sobre el proceso.</p>
-            <a class="whatsapp program-button program-button--whatsapp" data-message="Hola, quiero agendar una entrevista con Summer Work Al. ¿Me pueden orientar sobre los próximos pasos?" data-phone="18293317855">Agendar cita por WhatsApp →</a>
+            <h2 id="contact-interview-title">Solicita una entrevista</h2>
+            <p>Indícanos cuándo y cómo prefieres conversar. Nuestro equipo podrá orientarte sobre el programa de tu interés.</p>
+            <form class="lead-form" action="/api/form-submissions" method="post" data-submission-form>
+              <input type="hidden" name="form_type" value="appointment_request">
+              <input type="hidden" name="source_page" value="contacto">
+              <div class="lead-form__fields">
+                <div class="lead-form__field">
+                  <label for="appointment-name">Nombre completo <span aria-hidden="true">*</span></label>
+                  <input id="appointment-name" name="full_name" type="text" autocomplete="name" required>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                  <input id="appointment-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-email">Correo electrónico</label>
+                  <input id="appointment-email" name="email" type="email" autocomplete="email">
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-program">Programa <span aria-hidden="true">*</span></label>
+                  <select id="appointment-program" name="program" required>
+                    <option value="" selected disabled>Selecciona un programa</option>
+                    <option value="summer-work">Summer Work</option>
+                    <option value="internship-trainee">Internship / Trainee</option>
+                    <option value="summer-camp">Summer Camp</option>
+                    <option value="pasantia-espana">Pasantía España</option>
+                    <option value="plazas-empleo">Plazas de Empleo</option>
+                  </select>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-date">Fecha preferida</label>
+                  <input id="appointment-date" name="preferred_date" type="date">
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-mode">Modalidad preferida <span aria-hidden="true">*</span></label>
+                  <select id="appointment-mode" name="meeting_mode" required>
+                    <option value="" selected disabled>Selecciona una modalidad</option>
+                    <option value="virtual">Virtual</option>
+                    <option value="presencial">Presencial</option>
+                  </select>
+                </div>
+                <div class="lead-form__field lead-form__field--full">
+                  <label for="appointment-message">¿Qué te gustaría conversar?</label>
+                  <textarea id="appointment-message" name="message" rows="3"></textarea>
+                </div>
+                <label class="lead-form__consent lead-form__field--full">
+                  <input type="checkbox" name="consent" value="true" required>
+                  <span>Acepto que Summer Work Al me contacte para coordinar esta entrevista. *</span>
+                </label>
+              </div>
+              <button class="lead-form__submit" type="submit">Solicitar entrevista</button>
+              <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+            </form>
           </div>
           <div class="contact-interview__image">
-            <img src="../assets/team-group.jpg" alt="Edificio Torre Forum, donde se encuentran las oficinas de Summer Work Al" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Imagen ilustrativa de una conversación de orientación en oficina" loading="lazy" />
           </div>
         </div>
       </section>
@@ -167,14 +211,14 @@
         <div class="program-container">
           <header class="program-heading">
             <span class="eyebrow">VISÍTANOS</span>
-            <h2 id="contact-location-title">Encuéntranos en Torre Forum</h2>
+            <h2 id="contact-location-title">Encuéntranos en Torre Dominique II</h2>
             <p>Summer Work Al Recruiting Agency</p>
-            <p>Av. 27 de Febrero #495, El Millón / Torre Forum, Piso 10, Local 10C, Santo Domingo.</p>
+            <p>Torre Dominique II, Evaristo Morales, Santo Domingo, República Dominicana.</p>
           </header>
           <div class="contact-map">
             <iframe
-              src="https://www.google.com/maps?q=Av.+27+de+Febrero+495,+Torre+Forum,+Santo+Domingo&output=embed"
-              title="Ubicación de Summer Work Al Recruiting Agency en Torre Forum"
+              src="https://www.google.com/maps?q=Torre+Dominique+II,+Evaristo+Morales,+Santo+Domingo,+Rep%C3%BAblica+Dominicana&output=embed"
+              title="Ubicación de Summer Work Al Recruiting Agency en Torre Dominique II, Evaristo Morales"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen
@@ -194,9 +238,9 @@
 
     <footer class="summer-work-al-footer">
       <div class="summer-work-al-container footer-grid">
-        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/team-group.jpg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
+        <div><a href="../index.html#inicio" aria-label="Summer Work Al inicio"><img class="footer-logo" src="../assets/summer-work-al-logo.svg" alt="Summer Work Al" /></a><p>Intercambios culturales, laborales y educativos desde 2007.</p></div>
         <div><h3>Explora</h3><a href="../index.html#inicio">Inicio</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="instalaciones.html">Instalaciones</a><a href="galeria.html">Galería</a><a href="contacto.html">Contacto</a><a href="summer-work.html">Summer Work</a><a href="plazas-empleo.html">Plazas de Empleo</a><a href="internship-trainee.html">Internship / Trainee</a><a href="summer-camp.html">Summer Camp</a><a href="pasantia-espana.html">Pasantía España</a></div>
-        <div><h3>Summer Work Al Recruiting Agency</h3><p>Av. 27 de Febrero #495 El Millón / Torre Forum, Piso 10, Local 10C</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="tel:+18495816959">+1 849-581-6959</a><a href="mailto:">Summer Work Al</a></div>
+        <div><h3>Summer Work Al Recruiting Agency</h3><p>Torre Dominique II, Evaristo Morales, Santo Domingo, República Dominicana</p><a href="tel:+18093383222">+1 809-338-3222</a><a href="tel:+18495816959">+1 849-581-6959</a><a href="mailto:">Summer Work Al</a></div>
       </div>
       <div class="footer-bottom">© 2026 Summer Work Al · <a href="#inicio">Volver arriba ↑</a></div>
     </footer>
