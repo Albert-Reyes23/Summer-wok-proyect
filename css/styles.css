@@ -6,8 +6,8 @@
   --color-brand-red: #e6002e;
   --color-brand-muted: #5e6b80;
   --color-brand-pale: #f4f8fc;
-  --font-display: "Plus Jakarta Sans", sans-serif;
-  --font-sans: "Inter", sans-serif;
+  --font-display: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   --breakpoint-phone: 40.625rem;
   --breakpoint-nav: 71.875rem;
 }
@@ -29,6 +29,7 @@
   isolation: isolate;
 }
 
+/* Heroicons v2.2.0 outline SVGs, inlined for static HTML. */
 .site-icon {
   display: inline-block;
   width: 1em;
@@ -36,9 +37,68 @@
   flex: 0 0 auto;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
+  transform-origin: center;
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), filter 220ms ease;
+}
+
+.social-link__icon,
+.whatsapp-icon {
+  transform-origin: center;
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), filter 220ms ease;
+}
+
+a:hover .site-icon,
+a:focus-visible .site-icon,
+button:hover .site-icon,
+button:focus-visible .site-icon,
+.social-link:hover .social-link__icon,
+.whatsapp:hover .whatsapp-icon {
+  transform: translateY(-1px) scale(1.08);
+  filter: drop-shadow(0 2px 3px #071b4422);
+}
+
+.page-navigation-progress {
+  position: fixed;
+  z-index: 10000;
+  inset: 0 0 auto;
+  height: 4px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.page-navigation-progress[hidden] {
+  display: none;
+}
+
+.page-navigation-progress.is-active {
+  opacity: 1;
+}
+
+.page-navigation-progress.is-hiding {
+  opacity: 0;
+}
+
+.page-navigation-progress__bar {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 0 999px 999px 0;
+  background: linear-gradient(90deg, #0869b0, #52b9f5 58%, #e6002e);
+  box-shadow: 0 0 13px #0869b077;
+  transition: width 260ms cubic-bezier(.2,.75,.25,1);
+}
+
+.page-navigation-progress.is-active .page-navigation-progress__bar {
+  width: 74%;
+}
+
+.page-navigation-progress.is-complete .page-navigation-progress__bar {
+  width: 100%;
 }
 
 .hero__slides,
@@ -1091,10 +1151,25 @@
 }
 
 .program-benefits li::before {
-  content: "0" counter(benefit);
-  color: #c81035;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border: 1px solid #d9e7f4;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f3f9ff, #e4f1ff);
+  content: counter(benefit, decimal-leading-zero);
+  color: #0869b0;
   font-size: 12px;
   font-weight: 800;
+  box-shadow: 0 4px 12px #0869b010;
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), box-shadow 220ms ease;
+}
+
+.program-benefits li:hover::before {
+  transform: translateY(-3px) rotate(-4deg);
+  box-shadow: 0 9px 18px #0869b026;
 }
 
 .program-cta {
@@ -2456,8 +2531,8 @@
   place-items: center;
   padding: 11px;
   border-radius: 15px;
-  background: #fff0f3;
-  color: #c81035;
+  background: #e8f3ff;
+  color: #0869b0;
 }
 
 .spain-housing p {
@@ -2578,8 +2653,98 @@
   stroke: none;
 }
 
+.program-info-card__number,
+.program-documents article > span,
+.experiences-category-card__number,
+.contact-option-card__icon,
+.jobs-category__icon,
+.camp-reasons article > .site-icon,
+.spain-housing > .site-icon,
+.camp-steps article > span,
+.spain-process article > span,
+.camp-benefits article > span {
+  border: 1px solid #d9e7f4;
+  box-shadow: 0 4px 12px #0869b010;
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.program-documents article > span {
+  border-color: #f1d5dc;
+}
+
+.program-info-card:hover .program-info-card__number,
+.program-documents article:hover > span,
+.experiences-category-card:hover .experiences-category-card__number,
+.contact-option-card:hover .contact-option-card__icon,
+.jobs-category:hover .jobs-category__icon,
+.camp-steps article:hover > span,
+.spain-process article:hover > span,
+.camp-benefits article:hover > span {
+  transform: translateY(-3px) rotate(-4deg);
+  box-shadow: 0 9px 18px #0869b026;
+}
+
+.summer-work-card__badge {
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), box-shadow 220ms ease;
+}
+
+.summer-work-card:hover .summer-work-card__badge,
+.home-highlights__item:hover .site-icon,
+article:hover > .site-icon,
+article:focus-within > .site-icon,
+.spain-housing:hover .site-icon {
+  transform: translateY(-2px) rotate(-3deg) scale(1.06);
+  filter: drop-shadow(0 4px 6px #071b4422);
+}
+
 .summer-work-al-footer .social-link:hover {
   color: #80caff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-icon,
+  .social-link__icon,
+  .whatsapp-icon,
+  .page-navigation-progress,
+  .page-navigation-progress__bar,
+  .program-info-card__number,
+  .program-documents article > span,
+  .experiences-category-card__number,
+  .contact-option-card__icon,
+  .jobs-category__icon,
+  .camp-reasons article > .site-icon,
+  .spain-housing > .site-icon,
+  .camp-steps article > span,
+  .spain-process article > span,
+  .camp-benefits article > span,
+  .program-benefits li::before,
+  .summer-work-card__badge {
+    transition: none;
+  }
+
+  a:hover .site-icon,
+  a:focus-visible .site-icon,
+  button:hover .site-icon,
+  button:focus-visible .site-icon,
+  article:hover > .site-icon,
+  article:focus-within > .site-icon,
+  .social-link:hover .social-link__icon,
+  .whatsapp:hover .whatsapp-icon,
+  .spain-housing:hover .site-icon,
+  .program-info-card:hover .program-info-card__number,
+  .program-documents article:hover > span,
+  .experiences-category-card:hover .experiences-category-card__number,
+  .contact-option-card:hover .contact-option-card__icon,
+  .jobs-category:hover .jobs-category__icon,
+  .camp-steps article:hover > span,
+  .spain-process article:hover > span,
+  .camp-benefits article:hover > span,
+  .program-benefits li:hover::before,
+  .summer-work-card:hover .summer-work-card__badge,
+  .home-highlights__item:hover .site-icon {
+    transform: none;
+    filter: none;
+  }
 }
 
 @media (max-width: 700px) {

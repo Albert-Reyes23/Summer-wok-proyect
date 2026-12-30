@@ -360,3 +360,65 @@ document.querySelectorAll('[data-submission-form]').forEach((form, formIndex) =>
     await sendSubmission();
   });
 });
+
+const pageNavigationProgressKey = 'summer-work-navigation-progress';
+const pageNavigationProgress = document.createElement('div');
+pageNavigationProgress.className = 'page-navigation-progress';
+pageNavigationProgress.setAttribute('role', 'progressbar');
+pageNavigationProgress.setAttribute('aria-label', 'Cargando página');
+pageNavigationProgress.setAttribute('aria-valuetext', 'Cargando');
+pageNavigationProgress.hidden = true;
+pageNavigationProgress.innerHTML = '<span class="page-navigation-progress__bar"></span>';
+document.body.prepend(pageNavigationProgress);
+
+function startPageNavigationProgress() {
+  pageNavigationProgress.hidden = false;
+  pageNavigationProgress.classList.remove('is-complete', 'is-hiding');
+  void pageNavigationProgress.offsetWidth;
+  pageNavigationProgress.classList.add('is-active');
+}
+
+function finishPageNavigationProgress() {
+  pageNavigationProgress.classList.add('is-complete');
+  window.setTimeout(() => pageNavigationProgress.classList.add('is-hiding'), 170);
+  window.setTimeout(() => {
+    pageNavigationProgress.classList.remove('is-active', 'is-complete', 'is-hiding');
+    pageNavigationProgress.hidden = true;
+  }, 460);
+}
+
+try {
+  const navigationStartedAt = Number(sessionStorage.getItem(pageNavigationProgressKey));
+  if (navigationStartedAt && Date.now() - navigationStartedAt < 15000) {
+    sessionStorage.removeItem(pageNavigationProgressKey);
+    startPageNavigationProgress();
+    window.setTimeout(finishPageNavigationProgress, 90);
+  } else if (navigationStartedAt) {
+    sessionStorage.removeItem(pageNavigationProgressKey);
+  }
+} catch {
+  // The page still navigates normally when browser storage is unavailable.
+}
+
+document.addEventListener('click', event => {
+  const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+  if (!link || event.defaultPrevented || event.button !== 0) return;
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (link.hasAttribute('download') || (link.target && link.target.toLowerCase() !== '_self')) return;
+
+  const destination = new URL(link.href, window.location.href);
+  if (destination.origin !== window.location.origin) return;
+  if (!/\.html?$/i.test(destination.pathname) && !destination.pathname.endsWith('/')) return;
+  if (destination.pathname === window.location.pathname
+    && destination.search === window.location.search) return;
+  if (destination.href === window.location.href) return;
+
+  try {
+    sessionStorage.setItem(pageNavigationProgressKey, String(Date.now()));
+  } catch {
+    // The in-page progress bar still shows for the current document.
+  }
+
+  startPageNavigationProgress();
+  window.requestAnimationFrame(() => window.location.assign(destination.href));
+});
