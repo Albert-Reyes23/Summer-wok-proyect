@@ -1187,7 +1187,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("../assets/viaje\ img.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1311,7 +1311,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 35%, #061c43bd),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=85") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1423,7 +1423,7 @@
   inset: 0 38% 0 0;
   background:
     linear-gradient(90deg, #071d4230, #071d42c9),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=85") center / cover;
 }
 
 .experiences-story__content {
@@ -1474,7 +1474,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 35%, #061c43bd),
-    url("../assets/team-group.jpg") center 35% / cover;
+    url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1400&q=85") center 35% / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -1718,7 +1718,7 @@
     inset: 0 0 0 0;
     background:
       linear-gradient(180deg, #071d4233 0%, #071d42 75%),
-      url("../assets/team-group.jpg") center / cover;
+      url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85") center / cover;
   }
 
   .experiences-story__content {
@@ -1931,7 +1931,7 @@
   border-radius: 28px;
   background:
     linear-gradient(180deg, transparent 40%, #061c4340),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85") center / cover;
   box-shadow: 0 22px 55px #071b4424;
 }
 
@@ -2108,7 +2108,7 @@
   border-radius: 32px;
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85") center / cover;
   box-shadow: 0 24px 60px #071b4426;
 }
 
@@ -2153,7 +2153,7 @@
 .camp-hero__visual {
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1400&q=85") center / cover;
 }
 
 .spain-hero {
@@ -2164,7 +2164,7 @@
 .spain-hero__visual {
   background:
     linear-gradient(180deg, transparent 42%, #061c43a8),
-    url("../assets/team-group.jpg") center / cover;
+    url("https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1400&q=85") center / cover;
 }
 
 .camp-steps,
@@ -2248,7 +2248,9 @@
 
 .camp-counselor {
   padding-block: 74px;
-  background: linear-gradient(120deg, #061c43, #0755a1);
+  background:
+    linear-gradient(120deg, #061c43ee, #0755a1bf),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=85") center 48% / cover;
   color: white;
 }
 
