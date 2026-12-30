@@ -181,11 +181,67 @@
         </div>
       </section>
 
+      <section class="lead-form-section" id="solicitud-empleo" aria-labelledby="job-form-title">
+        <div class="program-container lead-form-layout">
+          <header class="lead-form-intro">
+            <span class="eyebrow">PLAZAS DE EMPLEO</span>
+            <h2 id="job-form-title">Cuéntanos qué empleo buscas</h2>
+            <p>Comparte tus áreas de interés y recibe orientación sobre las oportunidades y plazas disponibles.</p>
+            <p class="lead-form-required-note">Los campos marcados con * son obligatorios.</p>
+          </header>
+          <form class="lead-form lead-form-card" action="/api/form-submissions" method="post" data-submission-form>
+            <input type="hidden" name="form_type" value="job_interest">
+            <input type="hidden" name="source_page" value="plazas-empleo">
+            <input type="hidden" name="program" value="plazas-empleo">
+            <div class="lead-form__fields">
+              <div class="lead-form__field">
+                <label for="job-name">Nombre completo <span aria-hidden="true">*</span></label>
+                <input id="job-name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="job-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                <input id="job-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="job-email">Correo electrónico</label>
+                <input id="job-email" name="email" type="email" autocomplete="email">
+              </div>
+              <div class="lead-form__field">
+                <label for="job-position">Área de interés <span aria-hidden="true">*</span></label>
+                <input id="job-position" name="position_interest" type="text" placeholder="Ej.: hotelería, cocina, atención al cliente" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="job-destination">Destino preferido</label>
+                <input id="job-destination" name="preferred_destination" type="text" autocomplete="address-level2">
+              </div>
+              <div class="lead-form__field">
+                <label for="job-availability">Disponibilidad <span aria-hidden="true">*</span></label>
+                <select id="job-availability" name="availability" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="proxima-temporada">Próxima temporada</option>
+                  <option value="mas-informacion">Quiero conocer las fechas</option>
+                </select>
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="job-message">Información adicional</label>
+                <textarea id="job-message" name="message" rows="4"></textarea>
+              </div>
+              <label class="lead-form__consent lead-form__field--full">
+                <input type="checkbox" name="consent" value="true" required>
+                <span>Acepto que Summer Work Al me contacte sobre esta consulta. *</span>
+              </label>
+            </div>
+            <button class="lead-form__submit" type="submit">Consultar plazas</button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
       <section class="program-cta">
         <div class="program-container">
           <span class="eyebrow">CREANDO EXPERIENCIAS DESDE 2007</span>
           <h2>Únete y sé parte de la experiencia que te ofrecen nuestros programas.</h2>
-          <a class="whatsapp program-button program-button--red" data-message="Hola, quiero conocer las plazas de empleo disponibles y recibir orientación sobre los programas de Summer Work Al.">Solicitar información →</a>
+          <a class="program-button program-button--red" href="#solicitud-empleo">Consultar plazas disponibles →</a>
         </div>
       </section>
     </main>

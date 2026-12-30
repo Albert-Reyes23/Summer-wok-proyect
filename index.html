@@ -365,6 +365,8 @@
           <div class="mt-6 flex flex-wrap gap-[13px] max-phone:flex-col">
             <a class="inline-flex items-center justify-center rounded-full border-2 border-brand-red bg-brand-red px-[22px] py-[14px] text-center text-[13px] font-extrabold text-white hover:bg-[#bd0026] max-phone:w-full" href="./subpaginas/summer-work.html"
               >Conoce nuestros programas &nbsp; →</a
+            ><a class="inline-flex items-center justify-center rounded-full border-2 border-white bg-white/90 px-[22px] py-[14px] text-center text-[13px] font-extrabold text-brand-navy max-phone:w-full" href="#solicitud-informacion"
+              >Solicita orientación</a
             ><a
               class="whatsapp inline-flex items-center justify-center rounded-full border-2 border-brand-navy bg-white px-[22px] py-[14px] text-center text-[13px] font-extrabold text-brand-navy max-phone:w-full max-phone:border-white"
               data-message="Hola, me gustaría hablar con un asesor de Summer Work Al."
@@ -454,6 +456,56 @@
               >
             </div>
           </article>
+        </div>
+      </section>
+      <section class="lead-form-section" id="solicitud-informacion" aria-labelledby="home-lead-form-title">
+        <div class="summer-work-al-container lead-form-layout">
+          <header class="lead-form-intro">
+            <span class="eyebrow">DA EL PRIMER PASO</span>
+            <h2 id="home-lead-form-title">Recibe orientación para elegir tu programa</h2>
+            <p>Cuéntanos qué experiencia te interesa y nuestro equipo podrá orientarte sobre los próximos pasos.</p>
+            <p class="lead-form-required-note">Los campos marcados con * son obligatorios.</p>
+          </header>
+          <form class="lead-form lead-form-card" action="/api/form-submissions" method="post" data-submission-form>
+            <input type="hidden" name="form_type" value="general_inquiry">
+            <input type="hidden" name="source_page" value="home">
+            <div class="lead-form__fields">
+              <div class="lead-form__field">
+                <label for="home-full-name">Nombre completo <span aria-hidden="true">*</span></label>
+                <input id="home-full-name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="home-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                <input id="home-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="home-email">Correo electrónico</label>
+                <input id="home-email" name="email" type="email" autocomplete="email">
+              </div>
+              <div class="lead-form__field">
+                <label for="home-program">Programa de interés <span aria-hidden="true">*</span></label>
+                <select id="home-program" name="program" required>
+                  <option value="" selected disabled>Selecciona un programa</option>
+                  <option value="summer-work">Summer Work</option>
+                  <option value="internship-trainee">Internship / Trainee</option>
+                  <option value="summer-camp">Summer Camp</option>
+                  <option value="pasantia-espana">Pasantía España</option>
+                  <option value="plazas-empleo">Plazas de Empleo</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="home-message">¿Qué te gustaría consultar?</label>
+                <textarea id="home-message" name="message" rows="4"></textarea>
+              </div>
+              <label class="lead-form__consent lead-form__field--full">
+                <input type="checkbox" name="consent" value="true" required>
+                <span>Acepto que Summer Work Al me contacte para responder esta solicitud. *</span>
+              </label>
+            </div>
+            <button class="lead-form__submit" type="submit">Enviar solicitud</button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+          </form>
         </div>
       </section>
       <section class="home-highlights" aria-label="Summer Work Al en resumen">

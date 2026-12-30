@@ -58,3 +58,45 @@ if (homeStats && homeCounters?.length && !reducedMotion.matches) {
     homeCounters.forEach(animateCounter);
   }
 }
+
+document.querySelectorAll('[data-submission-form]').forEach(form => {
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+
+    const status = form.querySelector('[data-form-status]');
+    const submitButton = form.querySelector('button[type="submit"]');
+    const idleLabel = submitButton.textContent;
+
+    status.textContent = '';
+    status.removeAttribute('data-state');
+    submitButton.disabled = true;
+    submitButton.textContent = 'Enviando…';
+
+    try {
+      const response = await fetch(form.action, {
+        method: form.method.toUpperCase(),
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const result = await response.json();
+
+      if (!response.ok || result.success !== true) {
+        throw new Error(result.message || `El servidor respondió con ${response.status}.`);
+      }
+
+      form.reset();
+      status.dataset.state = 'success';
+      status.textContent = 'Gracias. Recibimos tu solicitud y nos pondremos en contacto contigo.';
+    } catch (error) {
+      console.error('No se pudo enviar el formulario.', error);
+      status.dataset.state = 'error';
+      status.textContent = 'No pudimos enviar tu solicitud. Intenta de nuevo o contáctanos por WhatsApp.';
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = idleLabel;
+    }
+  });
+});

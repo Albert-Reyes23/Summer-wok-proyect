@@ -153,9 +153,59 @@
         <div class="program-container contact-interview">
           <div class="contact-interview__copy">
             <span class="eyebrow">EMPEZAR</span>
-            <h2 id="contact-interview-title">Agenda tu entrevista</h2>
-            <p>Ponte en contacto con nosotros para coordinar tu entrevista. Escríbenos por WhatsApp y nuestro equipo te orientará sobre el proceso.</p>
-            <a class="whatsapp program-button program-button--whatsapp" data-message="Hola, quiero agendar una entrevista con Summer Work Al. ¿Me pueden orientar sobre los próximos pasos?" data-phone="18293317855">Agendar cita por WhatsApp →</a>
+            <h2 id="contact-interview-title">Solicita una entrevista</h2>
+            <p>Indícanos cuándo y cómo prefieres conversar. Nuestro equipo podrá orientarte sobre el programa de tu interés.</p>
+            <form class="lead-form" action="/api/form-submissions" method="post" data-submission-form>
+              <input type="hidden" name="form_type" value="appointment_request">
+              <input type="hidden" name="source_page" value="contacto">
+              <div class="lead-form__fields">
+                <div class="lead-form__field">
+                  <label for="appointment-name">Nombre completo <span aria-hidden="true">*</span></label>
+                  <input id="appointment-name" name="full_name" type="text" autocomplete="name" required>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                  <input id="appointment-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-email">Correo electrónico</label>
+                  <input id="appointment-email" name="email" type="email" autocomplete="email">
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-program">Programa <span aria-hidden="true">*</span></label>
+                  <select id="appointment-program" name="program" required>
+                    <option value="" selected disabled>Selecciona un programa</option>
+                    <option value="summer-work">Summer Work</option>
+                    <option value="internship-trainee">Internship / Trainee</option>
+                    <option value="summer-camp">Summer Camp</option>
+                    <option value="pasantia-espana">Pasantía España</option>
+                    <option value="plazas-empleo">Plazas de Empleo</option>
+                  </select>
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-date">Fecha preferida</label>
+                  <input id="appointment-date" name="preferred_date" type="date">
+                </div>
+                <div class="lead-form__field">
+                  <label for="appointment-mode">Modalidad preferida <span aria-hidden="true">*</span></label>
+                  <select id="appointment-mode" name="meeting_mode" required>
+                    <option value="" selected disabled>Selecciona una modalidad</option>
+                    <option value="virtual">Virtual</option>
+                    <option value="presencial">Presencial</option>
+                  </select>
+                </div>
+                <div class="lead-form__field lead-form__field--full">
+                  <label for="appointment-message">¿Qué te gustaría conversar?</label>
+                  <textarea id="appointment-message" name="message" rows="3"></textarea>
+                </div>
+                <label class="lead-form__consent lead-form__field--full">
+                  <input type="checkbox" name="consent" value="true" required>
+                  <span>Acepto que Summer Work Al me contacte para coordinar esta entrevista. *</span>
+                </label>
+              </div>
+              <button class="lead-form__submit" type="submit">Solicitar entrevista</button>
+              <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+            </form>
           </div>
           <div class="contact-interview__image">
             <img src="../assets/team-group.jpg" alt="Equipo de Summer Work Al" loading="lazy" />

@@ -195,6 +195,59 @@
         </div>
       </section>
 
+      <section class="lead-form-section" id="alianzas" aria-labelledby="partnership-form-title">
+        <div class="program-container lead-form-layout">
+          <header class="lead-form-intro">
+            <span class="eyebrow">EMPRESAS Y ORGANIZACIONES</span>
+            <h2 id="partnership-form-title">Conversemos sobre una colaboración</h2>
+            <p>Si representas a una empresa u organización, cuéntanos qué tipo de colaboración tienes en mente.</p>
+            <p class="lead-form-required-note">Los campos marcados con * son obligatorios.</p>
+          </header>
+          <form class="lead-form lead-form-card" action="/api/form-submissions" method="post" data-submission-form>
+            <input type="hidden" name="form_type" value="partnership_inquiry">
+            <input type="hidden" name="source_page" value="sobre-nosotros">
+            <div class="lead-form__fields">
+              <div class="lead-form__field">
+                <label for="partner-contact-name">Nombre de contacto <span aria-hidden="true">*</span></label>
+                <input id="partner-contact-name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="partner-organization">Organización <span aria-hidden="true">*</span></label>
+                <input id="partner-organization" name="organization" type="text" autocomplete="organization" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="partner-email">Correo electrónico <span aria-hidden="true">*</span></label>
+                <input id="partner-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="partner-phone">Número de teléfono</label>
+                <input id="partner-phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="partner-area">Área de colaboración <span aria-hidden="true">*</span></label>
+                <select id="partner-area" name="partnership_area" required>
+                  <option value="" selected disabled>Selecciona un área</option>
+                  <option value="empleo">Oportunidades de empleo</option>
+                  <option value="intercambio">Intercambio y programas internacionales</option>
+                  <option value="formacion">Formación y orientación</option>
+                  <option value="otra">Otra propuesta</option>
+                </select>
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="partner-message">Cuéntanos sobre tu propuesta <span aria-hidden="true">*</span></label>
+                <textarea id="partner-message" name="message" rows="4" required></textarea>
+              </div>
+              <label class="lead-form__consent lead-form__field--full">
+                <input type="checkbox" name="consent" value="true" required>
+                <span>Acepto que Summer Work Al me contacte sobre esta propuesta. *</span>
+              </label>
+            </div>
+            <button class="lead-form__submit" type="submit">Enviar propuesta</button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
       <section class="program-cta">
         <div class="program-container">
           <span class="eyebrow">DA EL PRÓXIMO PASO</span>

@@ -183,8 +183,56 @@
         </div>
       </section>
 
+      <section class="lead-form-section" id="solicitud-programa" aria-labelledby="spain-form-title">
+        <div class="program-container lead-form-layout">
+          <header class="lead-form-intro">
+            <span class="eyebrow">PASANTÍA ESPAÑA</span>
+            <h2 id="spain-form-title">Inicia tu preinscripción</h2>
+            <p>Déjanos tus datos y cuéntanos cuándo te gustaría participar. Este formulario es el primer paso para recibir orientación.</p>
+            <p class="lead-form-required-note">Los campos marcados con * son obligatorios.</p>
+          </header>
+          <form class="lead-form lead-form-card" action="/api/form-submissions" method="post" data-submission-form>
+            <input type="hidden" name="form_type" value="program_preapplication">
+            <input type="hidden" name="source_page" value="pasantia-espana">
+            <input type="hidden" name="program" value="pasantia-espana">
+            <div class="lead-form__fields">
+              <div class="lead-form__field">
+                <label for="spain-name">Nombre completo <span aria-hidden="true">*</span></label>
+                <input id="spain-name" name="full_name" type="text" autocomplete="name" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="spain-phone">Número de teléfono <span aria-hidden="true">*</span></label>
+                <input id="spain-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="lead-form__field">
+                <label for="spain-email">Correo electrónico</label>
+                <input id="spain-email" name="email" type="email" autocomplete="email">
+              </div>
+              <div class="lead-form__field">
+                <label for="spain-season">¿Cuándo te gustaría participar? <span aria-hidden="true">*</span></label>
+                <select id="spain-season" name="start_period" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="proxima-temporada">Próxima temporada</option>
+                  <option value="mas-informacion">Aún estoy explorando opciones</option>
+                </select>
+              </div>
+              <div class="lead-form__field lead-form__field--full">
+                <label for="spain-message">¿Qué te gustaría saber?</label>
+                <textarea id="spain-message" name="message" rows="4"></textarea>
+              </div>
+              <label class="lead-form__consent lead-form__field--full">
+                <input type="checkbox" name="consent" value="true" required>
+                <span>Acepto que Summer Work Al me contacte sobre esta preinscripción. *</span>
+              </label>
+            </div>
+            <button class="lead-form__submit" type="submit">Solicitar orientación</button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
       <section class="program-cta">
-        <div class="program-container"><span class="eyebrow">CUPOS LIMITADOS · SELECCIÓN CONTINUA</span><h2>Desbloquea tu próxima etapa profesional</h2><p>Aplica a la Pasantía España y da el siguiente paso en tu carrera.</p><a class="whatsapp program-button program-button--red" data-message="Hola, deseo aplicar a la Pasantía España. ¿Me pueden orientar sobre los cupos y el proceso?">Comenzar aplicación →</a></div>
+        <div class="program-container"><span class="eyebrow">CUPOS LIMITADOS · SELECCIÓN CONTINUA</span><h2>Desbloquea tu próxima etapa profesional</h2><p>Aplica a la Pasantía España y da el siguiente paso en tu carrera.</p><a class="program-button program-button--red" href="#solicitud-programa">Iniciar preinscripción →</a></div>
       </section>
     </main>
 
